@@ -68626,3 +68626,48 @@ https://iptv.yang-1989.xyz/tw/ehnvtp.m3u8
 https://stream.zeno.fm/g91qxch7gv8uv
 #EXTINF:-1,Universo Musical Villa Pehuenia
 https://stream.zeno.fm/khgfwxvh308uv
+#EXTINF:-1 tvg-id="VTV3.vn@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/VTV3_logo_07-09-2026.png/960px-VTV3_logo_07-09-2026.png" group-title="Undefined",VTV3 (576p)
+http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
+#EXTINF:-1,VOV Giao Thông Hà Nội
+http://media.kythuatvov.vn:7025/stream/?n=d318907dbf0a58b118c8
+#EXTINF:-1 group-title="Rutube (VPN)",Sky Sports Premier League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=b-UE8mWkeT2hsek2YPfmXg&e=2095896435&scheme=https
+#EXTINF:-1 tvg-id="italyserieaudinesevsfiorentina" tvg-name="All Soccer Events ⚽ | ⚽ Italy Serie A : Udinese 🇮🇹 vs Fiorentina 🇮🇹 (11:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Udinese_vs_Fiorentina.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy Serie A : Udinese 🇮🇹 vs Fiorentina 🇮🇹 (11:30)
+https://thedaddy.li/watch.php?id=3047
+#EXTINF:-1 tvg-id="italyseriecunionarzignanochiampovstrento" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Union ArzignanoChiampo 🇮🇹 vs Trento 🇮🇹 (11:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Union_ArzignanoChiampo_vs_Trento.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Union ArzignanoChiampo 🇮🇹 vs Trento 🇮🇹 (11:30)
+https://thedaddy.li/watch.php?id=20
+#EXTINF:-1 tvg-id="italyseriecspeziavspineto" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Spezia 🇮🇹 vs Pineto 🇮🇹 (11:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Spezia_vs_Pineto.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Spezia 🇮🇹 vs Pineto 🇮🇹 (11:30)
+https://thedaddy.li/watch.php?id=21
+#EXTINF:-1 tvg-id="italyseriecbarlettavsinterii" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Barletta 🇮🇹 vs Inter II 🇮🇹 (11:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barletta_vs_Inter_II.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Barletta 🇮🇹 vs Inter II 🇮🇹 (11:30)
+https://thedaddy.li/watch.php?id=23
+#EXTINF:-1 tvg-id="englandpremierleagueevertonvsliverpool" tvg-name="All Soccer Events ⚽ | ⚽ England Premier League : Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (12:00)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Everton_vs_Liverpool.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England Premier League : Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (12:00)
+https://thedaddy.li/watch.php?id=462
+#EXTINF:-1 tvg-id="italyserieccittadellavsprovercelli" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Cittadella 🇮🇹 vs Pro Vercelli 🇮🇹 (13:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cittadella_vs_Pro_Vercelli.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Cittadella 🇮🇹 vs Pro Vercelli 🇮🇹 (13:30)
+https://thedaddy.li/watch.php?id=874
+#EXTINF:-1 tvg-id="italyseriecjuventusiivsdolomitibellunesi" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Juventus II 🇮🇹 vs Dolomiti Bellunesi 🇮🇹 (13:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Juventus_II_vs_Dolomiti_Bellunesi.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Juventus II 🇮🇹 vs Dolomiti Bellunesi 🇮🇹 (13:30)
+https://thedaddy.li/watch.php?id=876
+#EXTINF:-1 tvg-id="italyseriecperugiavslivorno" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Perugia 🇮🇹 vs Livorno 🇮🇹 (13:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Perugia_vs_Livorno.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Perugia 🇮🇹 vs Livorno 🇮🇹 (13:30)
+https://thedaddy.li/watch.php?id=875
+#EXTINF:-1 tvg-id="italyseriecravennavssassaritorres" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Ravenna 🇮🇹 vs Sassari Torres 🇮🇹 (13:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Ravenna_vs_Sassari_Torres.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Ravenna 🇮🇹 vs Sassari Torres 🇮🇹 (13:30)
+https://thedaddy.li/watch.php?id=873
+#EXTINF:-1 tvg-id="italyseriecvirtuscasaranovscatania" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Virtus Casarano 🇮🇹 vs Catania 🇮🇹 (13:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Virtus_Casarano_vs_Catania.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Virtus Casarano 🇮🇹 vs Catania 🇮🇹 (13:30)
+https://thedaddy.li/watch.php?id=871
+#EXTINF:-1 tvg-id="italyseriecpotenzacalciovsaudacecerignola" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Potenza Calcio 🇮🇹 vs Audace Cerignola 🇮🇹 (13:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Potenza_Calcio_vs_Audace_Cerignola.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Potenza Calcio 🇮🇹 vs Audace Cerignola 🇮🇹 (13:30)
+https://thedaddy.li/watch.php?id=872
+#EXTINF:-1 tvg-id="italyserieasassuolovsnapoli" tvg-name="All Soccer Events ⚽ | ⚽ Italy Serie A : Sassuolo 🇮🇹 vs Napoli 🇮🇹 (14:00)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sassuolo_vs_Napoli.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy Serie A : Sassuolo 🇮🇹 vs Napoli 🇮🇹 (14:00)
+https://thedaddy.li/watch.php?id=77
+#EXTINF:-1 tvg-id="italyseriebmodenavscalciopadova" tvg-name="All Soccer Events ⚽ | ⚽ Italy Serie B : Modena 🇮🇹 vs Calcio Padova 🇮🇹 (14:00)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Modena_vs_Calcio_Padova.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy Serie B : Modena 🇮🇹 vs Calcio Padova 🇮🇹 (14:00)
+https://thedaddy.li/watch.php?id=105
+#EXTINF:-1 tvg-id="italyseriebsüdtirolvsmantova" tvg-name="All Soccer Events ⚽ | ⚽ Italy Serie B : Südtirol 🇮🇹 vs Mantova 🇮🇹 (14:00)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sudtirol_vs_Mantova.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy Serie B : Südtirol 🇮🇹 vs Mantova 🇮🇹 (14:00)
+https://thedaddy.li/watch.php?id=106
+#EXTINF:-1 tvg-id="italyseriebsampdoriavscremonese" tvg-name="All Soccer Events ⚽ | ⚽ Italy Serie B : Sampdoria 🇮🇹 vs Cremonese 🇮🇹 (16:15)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sampdoria_vs_Cremonese.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy Serie B : Sampdoria 🇮🇹 vs Cremonese 🇮🇹 (16:15)
+https://thedaddy.li/watch.php?id=68
+#EXTINF:-1 tvg-id="italyseriearomavsmonza" tvg-name="All Soccer Events ⚽ | ⚽ Italy Serie A : Roma 🇮🇹 vs Monza 🇮🇹 (17:00)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Roma_vs_Monza.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy Serie A : Roma 🇮🇹 vs Monza 🇮🇹 (17:00)
+https://thedaddy.li/watch.php?id=69
+#EXTINF:-1 tvg-id="italyseriebarezzovspisa" tvg-name="All Soccer Events ⚽ | ⚽ Italy Serie B : Arezzo 🇮🇹 vs Pisa 🇮🇹 (18:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Arezzo_vs_Pisa.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy Serie B : Arezzo 🇮🇹 vs Pisa 🇮🇹 (18:30)
+https://thedaddy.li/watch.php?id=108
+#EXTINF:-1 tvg-id="serieaitalycomovsjuventus" tvg-name="All Soccer Events ⚽ | ⚽ Serie A Italy : Como 🇮🇹 vs Juventus 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Como_vs_Juventus.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Serie A Italy : Como 🇮🇹 vs Juventus 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=151
+#EXTINF:-1 tvg-id="serieaeliterangersvicenzavsfiammeororoma" tvg-name="Rugby Union 🏉 | 🏉 Serie A Elite : Rangers Vicenza 🇮🇹 vs Fiamme Oro Roma 🇮🇹 (13:15)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rangers_Vicenza_vs_Fiamme_Oro_Roma.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Serie A Elite : Rangers Vicenza 🇮🇹 vs Fiamme Oro Roma 🇮🇹 (13:15)
+https://thedaddy.li/watch.php?id=882
