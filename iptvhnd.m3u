@@ -67401,8 +67401,6 @@ https://zekonew.newkso.ru/zeko/premium140/mono.m3u8
 http://sultanios.alwaysdata.net/vavo.php?ID=2493319111
 #EXTINF:-1 tvg-id="ONVFamily.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab20%20-%20ON%20VFamily.png" group-title="Entertainment;Family",ON V Family (480p)
 https://vmttv.dpdns.org/tv360?id=187
-#EXTINF:-1,HTV Se Pone Bueno
-https://stream.zeno.fm/ieagybudukavv
 #EXTINF:-1 tvg-id="HTVLive.do@SD" tvg-logo="https://i.imgur.com/0WBsAin.png" group-title="Entertainment",HTV Live (1080p) [Not 24/7]
 https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
 # -------- LA LIGA --------
@@ -68618,8 +68616,6 @@ http://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u
 http://ott3.nethubtv.vn/live/hatinhtv/chunklist_2.m3u8
 #EXTINF:-1 tvg-id="danang1" tvg-logo="https://i.postimg.cc/8jwBQ42q/dnrt1.png" group-title="Địa phương",Đà Nẵng 1
 http://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8
-#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
-https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
 #EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://iptv.yang-1989.xyz/logo/CINEMAX.webp" group-title="•台灣「Relay」" genre="•台灣「Relay」" ,CINEMAX「Relay」
 https://iptv.yang-1989.xyz/tw/ehnvtp.m3u8
 #EXTINF:-1,Vietnam War Rock
@@ -68628,8 +68624,6 @@ https://stream.zeno.fm/g91qxch7gv8uv
 https://stream.zeno.fm/khgfwxvh308uv
 #EXTINF:-1 tvg-id="VTV3.vn@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/VTV3_logo_07-09-2026.png/960px-VTV3_logo_07-09-2026.png" group-title="Undefined",VTV3 (576p)
 http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/?n=d318907dbf0a58b118c8
 #EXTINF:-1 group-title="Rutube (VPN)",Sky Sports Premier League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=b-UE8mWkeT2hsek2YPfmXg&e=2095896435&scheme=https
@@ -68671,3 +68665,9 @@ https://thedaddy.li/watch.php?id=108
 https://thedaddy.li/watch.php?id=151
 #EXTINF:-1 tvg-id="serieaeliterangersvicenzavsfiammeororoma" tvg-name="Rugby Union 🏉 | 🏉 Serie A Elite : Rangers Vicenza 🇮🇹 vs Fiamme Oro Roma 🇮🇹 (13:15)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rangers_Vicenza_vs_Fiamme_Oro_Roma.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Serie A Elite : Rangers Vicenza 🇮🇹 vs Fiamme Oro Roma 🇮🇹 (13:15)
 https://thedaddy.li/watch.php?id=882
+#EXTINF:-1,LIGUE 1+
+http://tv.streambox.fr/live/testlivestream/testlivestream/80.m3u8
+#EXTINF:-1,DAZN LA LIGA
+http://tv.streambox.fr/live/testlivestream/testlivestream/159.m3u8
+#EXTINF:-1,LA LIGA M+
+http://tv.streambox.fr/live/testlivestream/testlivestream/160.m3u8
