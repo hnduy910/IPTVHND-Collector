@@ -68673,36 +68673,8 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/160.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
 #EXTINF:-1 tvg-id="vtv10hd" tvg-logo="https://i.postimg.cc/tnH9zfxF/VTV10.png" group-title="VTV",VTV10
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv10/master.m3u8
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/
-#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
-http://media.kythuatvov.vn:7023/stream/
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/;stream/
-#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
-http://media.kythuatvov.vn:7023/;stream/
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuQTZ7dJbMy7bUpaKXlaY4CvUoxz7IzQasYg&s" group-title="VIỆT NAM",VOV1
-http://media.kythuatvov.vn:7001/listen.pls
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaRy8DNT2EyV0vPm1oye3N2o43VUthJ0_IdA&s" group-title="VIỆT NAM",VOV2
-http://media.kythuatvov.vn:7003/listen.pls
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQx1QbZewLeQWABiffxfgjp17UIRByi-lvag&s" group-title="VIỆT NAM",VOV3
-http://media.kythuatvov.vn:7005/listen.pls
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtQNhiNTxVkpJRnrGLfGs6MG5H2tqSW4_S9A&s" group-title="VIỆT NAM",VOV MINORITIES SERVICE HCMC
-http://media.kythuatvov.vn:7033/listen.pls
-#EXTINF:-1 tvg-logo="https://dvw7f7sqjk3ag.cloudfront.net/images/radio/64904.png" group-title="VIỆT NAM",VOV MINORITIES SERVICE MEKONG
-http://media.kythuatvov.vn:8031
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLBmnLZ3-_NqDwr3upo_xYCff3upAVlIRJlw&s" group-title="VIỆT NAM",VOVGT HANOI
-http://media.kythuatvov.vn:7025/listen.pls
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLBmnLZ3-_NqDwr3upo_xYCff3upAVlIRJlw&s" group-title="VIỆT NAM",VOVGT TPHCM
-http://media.kythuatvov.vn:7023/listen.pls
-#EXTINF:-1 tvg-logo="https://i.ibb.co/xtm41Yyp/486609043-9668733523179342-2092789379023659257-n.jpg" group-title="VIỆT NAM",VOV RADIO3260 (VOVGT DUYEN HAI)
-http://media.kythuatvov.vn:7025/
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/?n=d318907dbf0a58b118c8
 #EXTINF:-1,HTV Se Pone Bueno
 https://stream.zeno.fm/ieagybudukavv
-#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
-http://media.kythuatvov.vn:7023/stream/?n=efdca6bd60c5d7184180
 #EXTINF:-1 tvg-logo="https://fo2izhyijxvod.vcdn.cloud/MAM/VTC/HOP_TAC/PHIM_LE/2020/08/31/CHIEN_LANG/thumbnail/31082020151539/151541_chien_langt.jpg" group-title="Phim Lẻ Chọn Lọc", Chiến lang (VTC Now)
 https://vcv60b6khlvod.vcdn.cloud///mam/vtc/hop_tac/phim_le/2020/08/31/chien_lang/hls/1080p/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://static2.vieon.vn/vieplay-image/carousel_web_v4_ntc/2020/12/24/812ia5ic_1920x1080-quanhanhquadu-khongtitle_1920_1080.webp" group-title="Phim Lẻ Chọn Lọc", Siêu nhanh  (VTC Now)
@@ -69001,3 +68973,7 @@ https://1011154949.vnns.net/CDN-FPT02/HTVC-CANHAC-HD-1080p/playlist.m3u8
 http://hodam:87654321@hothanhdam.dsmynas.com:9981/stream/channelid/2070636906?profile=pass
 #EXTINF:-1 tvg-id="quangtri" tvg-logo="https://i.imgur.com/xl4m2mn.png" group-title="🇻🇳| Địa phương",Quảng Trị
 https://ott4.nethubtv.vn/live/quangtritv/playlist.m3u8
+#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
+https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
+#EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://iptv.yang-1989.xyz/logo/CINEMAX.webp" group-title="•台灣「Relay」" genre="•台灣「Relay」" ,CINEMAX「Relay」
+https://iptv.yang-1989.xyz/tw/j6evbd.m3u8
