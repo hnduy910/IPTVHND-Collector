@@ -68488,8 +68488,6 @@ https://www.youtube.com/watch?v=ER8WhcxVIiA
 https://www.youtube.com/watch?v=NMWG_7_Y4Q4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/qw579ueY9nL_DWk238scQ521EMnbdlE32W67H8Azk-hb9CT8koQ3BM0j3MZUCtztwsy0vDpQfw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",LAS VOCES DEL FÚTBOL 
 https://www.youtube.com/watch?v=94sph8VBKlM
-#EXTINF:-1,VietNam
-https://stream.zeno.fm/2141ytrbn48uv
 #EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://iptv.yang-1989.xyz/logo/CINEMAX.webp" group-title="•台灣「Relay」" genre="•台灣「Relay」" ,CINEMAX「Relay」
 https://iptv.yang-1989.xyz/tw/3nmeru.m3u8
 #EXTINF:-1 tvg-id="SonyMax.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="Movies",Sony Max HD (1080p)
@@ -68673,8 +68671,6 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/160.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
 #EXTINF:-1 tvg-id="vtv10hd" tvg-logo="https://i.postimg.cc/tnH9zfxF/VTV10.png" group-title="VTV",VTV10
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv10/master.m3u8
-#EXTINF:-1,HTV Se Pone Bueno
-https://stream.zeno.fm/ieagybudukavv
 #EXTINF:-1 tvg-logo="https://fo2izhyijxvod.vcdn.cloud/MAM/VTC/HOP_TAC/PHIM_LE/2020/08/31/CHIEN_LANG/thumbnail/31082020151539/151541_chien_langt.jpg" group-title="Phim Lẻ Chọn Lọc", Chiến lang (VTC Now)
 https://vcv60b6khlvod.vcdn.cloud///mam/vtc/hop_tac/phim_le/2020/08/31/chien_lang/hls/1080p/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://static2.vieon.vn/vieplay-image/carousel_web_v4_ntc/2020/12/24/812ia5ic_1920x1080-quanhanhquadu-khongtitle_1920_1080.webp" group-title="Phim Lẻ Chọn Lọc", Siêu nhanh  (VTC Now)
@@ -68973,7 +68969,23 @@ https://1011154949.vnns.net/CDN-FPT02/HTVC-CANHAC-HD-1080p/playlist.m3u8
 http://hodam:87654321@hothanhdam.dsmynas.com:9981/stream/channelid/2070636906?profile=pass
 #EXTINF:-1 tvg-id="quangtri" tvg-logo="https://i.imgur.com/xl4m2mn.png" group-title="🇻🇳| Địa phương",Quảng Trị
 https://ott4.nethubtv.vn/live/quangtritv/playlist.m3u8
-#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
-https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
 #EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://iptv.yang-1989.xyz/logo/CINEMAX.webp" group-title="•台灣「Relay」" genre="•台灣「Relay」" ,CINEMAX「Relay」
 https://iptv.yang-1989.xyz/tw/j6evbd.m3u8
+#EXTINF:-1,Universo Musical Villa Pehuenia
+https://stream.zeno.fm/khgfwxvh308uv
+#EXTINF:-1 group-title="Hindi Entertainment" tvg-logo="https://i.ibb.co/TrG0DVS/Sonymax2.jpg",SONY MAX 2 
+http://103.179.246.243:8000/play/a01s
+#EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co/P5GtXnS/Sonymax.jpg",Sony Max
+http://221.120.204.4/SONY-MAX-LOCKLE/index.m3u8
+#EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co/P5GtXnS/Sonymax.jpg",Sony Max UK
+http://familyplus.me:8080/live/younes123/123456/72072.ts
+#EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co/bN0V0LF/Star-Movies-HD.jpg",Star Movies
+http://103.179.246.243:8000/play/a00v
+#EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co/DW4SzvT/Hbo1.png", HBO 1
+http://familyplus.me:8080/live/younes123/123456/59130.ts
+#EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co/HDtmV1j/Hbo2.png", HBO 2
+http://familyplus.me:8080/live/younes123/123456/59117.ts
+#EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co/bN3V1Pw/Hbo3.png", HBO 3
+http://familyplus.me:8080/live/younes123/123456/196803.ts
+#EXTINF:-1group-title="Movies" tvg-logo="https://i.ibb.co/ZBcGn6M/Cinemax.jpg",Cinemax
+http://103.179.246.243:8000//play/a01g
