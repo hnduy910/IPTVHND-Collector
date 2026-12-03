@@ -635,6 +635,10 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/Plex/fr.xml.gz"
 #EXTM3U x-tvg-url="https://epg.iill.top/epg.xml.gz"
 #EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz,https://worker-9dd4.onrender.com/guide.xml.gz"
+# IPFS Acestream Channels - 2026-12-03 11:28:48
+# Total Channels: 74
+# Generated: 2026-12-03T11:13:17Z
+#EXTM3U all dead end of life streambox ?
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Stingray Soccer Anthems (1080p)
 https://lotus.stingray.com/manifest/ose-347ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-logo="https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png" tvg-country="UK" tvg-language="eng" group-title="Sports" nexus-score="70",Strongman Champions League (1080p)
