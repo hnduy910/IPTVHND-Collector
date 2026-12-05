@@ -904,7 +904,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/dineshkn-dev/hyper-tv/edd3c1874b9e8baace30aae8dbbe3abc8d55163e/data/playlist.m3u8": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/elchupacabr/zerotrust/8c85f37e4e66576dbb7db715f0219f96d178a897/iptv.m3u": {
@@ -2076,7 +2076,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/3dc6da0a3a88ec9978b6c33e73faf1831ff131ea/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/bd370c42bb81cf32dde4ba37274cfd093b330dda/streams/be_samsung.m3u": {
@@ -2920,7 +2920,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/986c252a2a442d74da95602607e552e1486a6d3f/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/75ad906badded4951e9d62623794b0047a92f687/streams/be_samsung.m3u": {
@@ -3300,7 +3300,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/0efbb978f40e0cab221ca4a7a0def8ac8cce6f0d/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/d7e168d7609032bf2893e6d8debeae742ebf860d/streams/ca_stingray.m3u": {
@@ -3768,7 +3768,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/71e154756564ee099ea4e6f952523bf8474258f4/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/6d0102ec1754b217b7e34ea12c2f13aecabac44f/netplus-zappr.m3u8": {
@@ -4472,7 +4472,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/4d5d5993e4032533dc6e53768de64e0370f7c5f0/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/c58b638d637eaf803b6175dadb674dd013ecc761/streams/be_samsung.m3u": {
@@ -5192,7 +5192,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/a278f918b5814668135c8019d6f174661ebe727c/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/d26a66b0e0cfbecf5d4aef50e52a886c1ceb159b/streams/be_samsung.m3u": {
@@ -5988,7 +5988,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/d5a7bfbbed83f4e9999a61659329322ffe69870f/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/ce31f2ae2be2817b7f6540434cddf4be8017eb15/netplus-zappr.m3u8": {
@@ -6224,7 +6224,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/198809f456d33a54f96c821b8ffac5cf2e3fbd95/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/340c35cefbfc3d6574042ad92ee5ebfa9bbe69a1/+merged+/s/spanish_(argentina).m3u": {
@@ -6612,7 +6612,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/e52131273087661f562cac832d54b58ec45c7abd/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/e0d01a0c45f04aca5374b51eff8a6b61265a2663/netplus-zappr.m3u8": {
@@ -7628,7 +7628,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/18ec9838b52c4954ac80aae3d57523f75d711624/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/5eaeec966cf0234a3b2d70e3f7ab1ceed7ca6d86/streams/be_samsung.m3u": {
@@ -7996,7 +7996,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/16a8209074dc599a740c2b6376d4ad468730c573/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/e391616922eef6c821af4490972d840472c88688/streams/be_samsung.m3u": {
@@ -8472,7 +8472,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/a600db78302a9fe789ba397bbff7a057f18f85e0/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/18150d85f81863651765665fcd80b7c0317f4fce/streams/ca_stingray.m3u": {
@@ -8892,7 +8892,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/4f297485ca339b0515aef269cc36ff7024bc9c7b/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/879ad2820fef118ea22c135b442c662fa7c6abf8/netplus-zappr.m3u8": {
@@ -9716,7 +9716,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/48ba869a2dffaad9e6df3e61c91b44f46cb248d5/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/a0f6db2a66764eda0eb323bfd8560d7541756a51/streams/be_samsung.m3u": {
@@ -10608,7 +10608,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/e851e7360af0a1a1c78b084d52258716931c30e5/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/8f67116dc73e7d794028fe310d8de0077b409902/streams/be_samsung.m3u": {
@@ -11192,7 +11192,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/0ebe0f7333019aa7656f260d04ae51afb7478897/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/0875fb298f7096ac747dfdd3dd95286f28172359/netplus-zappr.m3u8": {
@@ -11364,7 +11364,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/2151bf911302094977555369033ecbf22143d178/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/dd8536a7b8eb2eb4fb328bc95b78998cd443f7ff/streams/ca_stingray.m3u": {
@@ -11608,7 +11608,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/fbff2447be59337905220cac123670ef4f1c0105/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/017e2a7bcb445bcfc3550760cdf02e03da1fa453/SwisscomIPTV-brut.m3u": {
@@ -12516,7 +12516,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/82449acd09767896d38a335708e6609a981af675/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/bd99d735bf841c99c268938ce58bb7c4ce2c8870/streams/be_samsung.m3u": {
@@ -12988,7 +12988,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/e69c0cb6a185657a91f143ab1150d8f6e465f14b/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/fe6031f70bec84818ad2e94e5347c2fa1a898f39/streams/ca_stingray.m3u": {
@@ -13760,7 +13760,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/9bb4f66c40e54e927fce83725f453ef82990cd91/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/141978fe0ffacce0d456054595196e12363f6ea1/streams/ca_stingray.m3u": {
@@ -15296,7 +15296,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/d60a3051809a3983001c764ebcc4f83fc9ef1f27/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/f759c62f2e80dd4233e78f043771a3ed0f9f8e47/streams/ca_stingray.m3u": {
@@ -16172,7 +16172,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/618232058b021a95aebdfa4ed80a9694ed51b9ce/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/81c6cc4c31dfc913c1a2d47fb7da2aceb147e8de/streams/be_samsung.m3u": {
@@ -17072,7 +17072,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/4e6361d671eb36a143f247e0ba2250c4e77524c8/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/3680275f948f2ae7467a5e1db75a6f4e5db3e656/netplus-zappr.m3u8": {
@@ -17336,7 +17336,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/d88aff428dbff031df0deb67de0d0fe5194d09be/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/c7281e53ae78c0a2864ea5f82583000388b7a79a/streams/ca_stingray.m3u": {
@@ -18164,7 +18164,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/a8ad80193ea1441e567322ee9cb555e3d47f14a8/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/judy-gotv/iptv/d79751f6be41d44a604d34ec7e455b79c1de15e5/JapanTV.m3u8": {
@@ -18808,7 +18808,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/d5dd862f7dcc1c89df3add9f26260474ead836c1/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/3bf28f6ae2bcef14c6ad7fbba6be96d8987216f3/streams/it.m3u": {
@@ -19508,7 +19508,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/f75b83b2e1a8555affc6ed057244ee47a5f05d23/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/64ade04f236685faea047b8092ca38245c278fbf/streams/be_samsung.m3u": {
@@ -20180,7 +20180,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/3cd0df09bec096b19153e10356bad1402eb31eb3/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/1822fe5ef828f17b9f136ce855d897316c8537e4/netplus-zappr.m3u8": {
@@ -20996,7 +20996,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/eeb31271a74d1ee3fda0fc369f837d293c5b1693/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/e0e21fc3d11c8a33904993e6722df25069c3c4e2/netplus-zappr.m3u8": {
@@ -21536,7 +21536,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/8acb1e8fe31df673f75e1f2a73e9f94effd4de82/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/0f5728f2872b7cf63d0c177caef37667c5b7eecf/streams/be_samsung.m3u": {
@@ -22272,7 +22272,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/904af3e0d5a32a1b176b406610ac226a0c716b20/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/dab4cf02a9d22fc8b84324d0bf24a6a2a02c151c/streams/it.m3u": {
@@ -23056,7 +23056,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/cf4f07edeb0aa9b60dfe39bd28693e75eae5d1db/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/86ebd0ae82eb73e891f9f4980c0fe84b78175e02/netplus-zappr.m3u8": {
@@ -23588,7 +23588,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/a96b950f81be8f27c48a36a4e27af260d3e5603c/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/da2e6062bbc44ae8e7875ea645f4a46a4f4055f2/streams/be_samsung.m3u": {
@@ -23944,7 +23944,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/87eb5f0b8150f1879ef204a4f84647cac6041517/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-org/iptv/cd80937377d708ee6f3980b947b890932384b4ad/streams/ca_stingray.m3u": {
@@ -24468,7 +24468,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/0cfcba6bbac944fb5a884f89a24867ac405125b4/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/5aa4f74c6f7a625c73d180e5db27a87b3eecc834/netplus-zappr.m3u8": {
@@ -24664,7 +24664,7 @@
     "last_check_ok": true
   },
   "https://raw.githubusercontent.com/iprtl/m3u/b50d16ca91384c00e622a50be94da7c895490fad/Freetv.m3u": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_check_ok": false
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/85aed26de2c53ca5e5628700cf7b1953e91eea61/streamboxtv.m3u": {
@@ -25579,65 +25579,9 @@
     "consecutive_failures": 0,
     "last_check_ok": true
   },
-  "https://raw.githubusercontent.com/Arnav-Singh-5080/CricScope/e00865dcd962b120966c2d004b43cf0b545b40be/dataset_info.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/Athlon1600/SerpScraper/96af309bf76c1eeb59577dad27304614d7c2637e/etc/terms.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/DerwenAI/pytextrank/e119be8516b4414734d89e73cd961b85a2e67ba0/dat/cfc.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/e6229345cfef7a3d4b51f449405ec0aac8e6f3fb/Danh sách kênh/Gói chính thức/Hà Nội IPTV.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/M-S83/scandinavian-betting-project/5ea6937d05e0d54918f60a591f41d312948eb60e/README.md/README.md": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/PacktPublishing/Python-Network-Programming-Cookbook-Second-Edition/7a2618500cd7a3a4ff527751664bd9b39bb63a7a/Chapter06/op.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/TributeLLC/205522/80fb4a2f51a102962bf8291b33c9c18aafeebe56/Kênh VTC.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/asdjkl6/asdjkl6.github.io/01666f23d148a48a50b92850bb8830f69125cf15/.m3u/群专用.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/atsushi444/iptv/c8bd44e531d84a1e48e37431ae0d5fcd44cb333b/channel/M.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
   "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/c08eece91be56926000e7539de136eb3ee1deb99/LiveTV/Thailand/LiveTV.m3u": {
     "consecutive_failures": 0,
     "last_check_ok": true
-  },
-  "https://raw.githubusercontent.com/cewatkins/supersonic/b23335094eccd1dae3490cef7bcaa9ca2f9699c0/playlists/by_artist/Soccer Mommy.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/crownstream/KSI/44872895b60f233b4fdc85b6be9a2611178d0a08/soccer.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/dhalima3/Autoscribe/b456faa01deb67b29183dbe756fe12e06353a68c/data/pre.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/eklins/FDTV/d7761a26ced0bf2c7169796167a10cc0f987b965/zz/IPTV 202301.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/eklins/FDTV/d7761a26ced0bf2c7169796167a10cc0f987b965/zz/IPTV20220707 国际.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
   },
   "https://raw.githubusercontent.com/evafourbasri-afk/streamedsu-autoscraper/3a2e5d38cedd9a2a9517481fdacf60cbdb07f716/Branch/all.m3u": {
     "consecutive_failures": 0,
@@ -25647,66 +25591,6 @@
     "consecutive_failures": 0,
     "last_check_ok": true
   },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/150443.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/40633.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/44246.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/44294.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/444186.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/444778.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/445806.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/446585.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/446647.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/447005.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/449917.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/501104.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/520416.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/fajri91/Search-Engine-TFIDF-with-Query-Expansion/1323b04a1b3b7485e9e6cd19f5a858fa22c36471/doc2/683736.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/harmony-one/x/145b36648a519d85dd1fbf23731e71972d049b91/data/soccer.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
   "https://raw.githubusercontent.com/iptv-org/iptv/6e2a3158ee3d336e926988b92eb3055071d449b8/streams/ca_stingray.m3u": {
     "consecutive_failures": 0,
     "last_check_ok": true
@@ -25714,10 +25598,6 @@
   "https://raw.githubusercontent.com/iptv-org/iptv/6e2a3158ee3d336e926988b92eb3055071d449b8/streams/vn.m3u": {
     "consecutive_failures": 0,
     "last_check_ok": true
-  },
-  "https://raw.githubusercontent.com/iptv-pro/iptv-pro.github.io/be258403eb120250c368622892901bac52015141/list.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
   },
   "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/360592ed7797c9c337975f22db64dc0103408baa/+checked+/c/content.m3u": {
     "consecutive_failures": 0,
@@ -25843,62 +25723,70 @@
     "consecutive_failures": 0,
     "last_check_ok": true
   },
-  "https://raw.githubusercontent.com/kilirushi/iptv/69637838302afc77212b867d8cffa3fb5c2371d0/vn copy 2.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/kilirushi/iptv/69637838302afc77212b867d8cffa3fb5c2371d0/vn copy.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
   "https://raw.githubusercontent.com/myfriendqaz/LiveTVCollector/38d0d64a450c41fac23df5297c450212425a053d/LiveTV/Thailand/LiveTV.m3u": {
     "consecutive_failures": 0,
     "last_check_ok": true
   },
-  "https://raw.githubusercontent.com/openfootball/league-starter/4fe6fa7dac48ec59dafed0ee27abbda0b55f0775/v0/leagues.txt": {
+  "https://raw.githubusercontent.com/cuncon150413-cmd/tl-ottiptv/c6d5ee65f2bdc9b48fbea158638e8d45f545e588/VTVGo.m3u": {
+    "consecutive_failures": 0,
+    "last_check_ok": true
+  },
+  "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/360592ed7797c9c337975f22db64dc0103408baa/keep_one/folk.m3u": {
+    "consecutive_failures": 0,
+    "last_check_ok": true
+  },
+  "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/360592ed7797c9c337975f22db64dc0103408baa/my_radio-box/checked/news.m3u": {
+    "consecutive_failures": 0,
+    "last_check_ok": true
+  },
+  "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/360592ed7797c9c337975f22db64dc0103408baa/my_radio-box/checked/talk.m3u": {
+    "consecutive_failures": 0,
+    "last_check_ok": true
+  },
+  "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/360592ed7797c9c337975f22db64dc0103408baa/my_radio-box/folk.m3u": {
+    "consecutive_failures": 0,
+    "last_check_ok": true
+  },
+  "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/360592ed7797c9c337975f22db64dc0103408baa/radio-mixer/checked/news.m3u": {
+    "consecutive_failures": 0,
+    "last_check_ok": true
+  },
+  "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/360592ed7797c9c337975f22db64dc0103408baa/radio-mixer/checked/talk.m3u": {
+    "consecutive_failures": 0,
+    "last_check_ok": true
+  },
+  "https://raw.githubusercontent.com/kereydoncic/NNNNN/581bfdebced471f966e0cd4167bed8a7b46bbd9f/unapalang v5.m3u": {
     "consecutive_failures": 1,
     "last_check_ok": false
   },
-  "https://raw.githubusercontent.com/openfootball/leagues/500b3eb4958e57849f93f816261149e0286e25c4/0-attic/sco.txt": {
+  "https://raw.githubusercontent.com/kereydoncic/iptcccc/dc02309e6a9dc56039334599b5100d3c36ddc51f/salpak v2.m3u": {
     "consecutive_failures": 1,
     "last_check_ok": false
   },
-  "https://raw.githubusercontent.com/openfootball/openfootball.github.io/8e148c8f7d8fc502fd57cf54fa52d5c7829f294f/llms.txt": {
+  "https://raw.githubusercontent.com/kilirushi/iptv/69637838302afc77212b867d8cffa3fb5c2371d0/vn copy.m3u": {
+    "consecutive_failures": 2,
+    "last_check_ok": false
+  },
+  "https://raw.githubusercontent.com/vuong93st/tiviktv/96e37e3ff8635dc5aeb9d029de20c11c8e1cf085/vtv1.m3u": {
     "consecutive_failures": 1,
     "last_check_ok": false
   },
-  "https://raw.githubusercontent.com/phuhdtv/phuhdtv.github.io/800b3a323cc3383264d66680c9744b06e704f797/list fpt udpxy.m3u": {
+  "https://raw.githubusercontent.com/vuong93st/tiviktv/96e37e3ff8635dc5aeb9d029de20c11c8e1cf085/vtv3.m3u": {
     "consecutive_failures": 1,
     "last_check_ok": false
   },
-  "https://raw.githubusercontent.com/pssguy/premierLeague/60a3300546689abe4a897b94ef7ac3c59a69570a/include.txt": {
+  "https://raw.githubusercontent.com/vuong93st/tiviktv/96e37e3ff8635dc5aeb9d029de20c11c8e1cf085/vtv5.m3u": {
     "consecutive_failures": 1,
     "last_check_ok": false
   },
-  "https://raw.githubusercontent.com/qirenzhidao/tvbox18/86e1e39338ae41fcbceb9d0d3896a7618ced6cd6/js/mitv.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/suriyadeepan/rnn-from-scratch/4659447be8473a45ce2cc8f90fe4e99968be6c11/data/sms/sms.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/vibhavnirmal/Knowledge-Graph-based-QnA/498dcf71bd6545e5e4dbe71f3112bfc677c1bbe5/data.txt": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/yoyo82520/huaiptv/3f2dd11c22bdfb87f9f96e4e808894ff77c29c7e/HaNoi IPTV.m3u": {
-    "consecutive_failures": 1,
-    "last_check_ok": false
-  },
-  "https://raw.githubusercontent.com/zachlagden/Pi-hole-Optimized-Blocklists/72c01e757c93294ed5cdffcc73136e85835e65b6/whitelist.txt": {
+  "https://raw.githubusercontent.com/vuong93st/tiviktv/96e37e3ff8635dc5aeb9d029de20c11c8e1cf085/vtv6.m3u": {
     "consecutive_failures": 1,
     "last_check_ok": false
   },
   "__meta__": {
-    "query_cursor": 2,
-    "newly_discovered_sources": 37,
-    "removed_after_failure_threshold": 0,
-    "validated_candidates": 119
+    "query_cursor": 10,
+    "newly_discovered_sources": 7,
+    "removed_after_failure_threshold": 38,
+    "validated_candidates": 51
   }
 }

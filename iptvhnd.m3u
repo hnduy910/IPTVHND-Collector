@@ -68991,8 +68991,6 @@ http://familyplus.me:8080/live/younes123/123456/59117.ts
 http://familyplus.me:8080/live/younes123/123456/196803.ts
 #EXTINF:-1group-title="Movies" tvg-logo="https://i.ibb.co/ZBcGn6M/Cinemax.jpg",Cinemax
 http://103.179.246.243:8000//play/a01g
-#EXTINF:-1,VietNam
-https://stream.zeno.fm/2141ytrbn48uv
 #EXTINF:-1 tvg-chno="197" tvg-id="Soccer.Dummy.us" tvg-name="[Denmark SuperLiga] Odense vs Nordsjaelland (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/Danish-Superliga-logo.png" group-title="Live Events",[Denmark SuperLiga] Odense vs Nordsjaelland (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -69222,5 +69220,7 @@ https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8
 http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
 https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
-#EXTINF:-1,Premier League 7 (English)
-http://live.talksport.com/channel7m-en
+#EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="General",An Giang TV 1 (576p)
+https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
+#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Movies",Sony Movies Latin America (1080p)
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
