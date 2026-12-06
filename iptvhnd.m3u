@@ -69226,7 +69226,13 @@ https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 https://stream.zeno.fm/2141ytrbn48uv
 #EXTINF:-1,Universo Musical Villa Pehuenia
 https://stream.zeno.fm/khgfwxvh308uv
-#EXTINF:-1,HTV Se Pone Bueno
-https://stream.zeno.fm/ieagybudukavv
 #EXTINF:-1,Hit Huesca
 http://stm1.emiteonline.com:8003/hitradio
+#EXTINF:-1 tvg-id="HuelvaConectaTV.es@HD" tvg-logo="https://huelvaconecta.com/wp-content/uploads/2026/09/cropped-logoweb200x200.png" group-title="General",Huelva Conecta TV
+https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8
+#EXTINF:-1 tvg-id="SkySportsFootball.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png" group-title="Sports",Sky Sports Football
+https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
+#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
+https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal.Cine.Sony.sv" tvg-name="" tvg-logo="https://i.imgur.com/ZhH7tLU.png" tvg-country="" tvg-language="" group-title="Movies",Sony Movies
+https://zap-live1-ott.izzigo.tv/4/out/u/dash/SONY-MOVIES-HD/default.mpd
