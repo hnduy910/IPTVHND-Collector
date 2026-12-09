@@ -69232,8 +69232,6 @@ https://stream.zeno.fm/2141ytrbn48uv
 https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8
 #EXTINF:-1 tvg-id="SkySportsFootball.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png" group-title="Sports",Sky Sports Football
 https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
-#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
-https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal.Cine.Sony.sv" tvg-name="" tvg-logo="https://i.imgur.com/ZhH7tLU.png" tvg-country="" tvg-language="" group-title="Movies",Sony Movies
 https://zap-live1-ott.izzigo.tv/4/out/u/dash/SONY-MOVIES-HD/default.mpd
 #EXTINF:-1 tvg-id="ElCanaldelFutbol.ec@SD" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="Sports",El Canal del Futbol (576p)
@@ -69471,3 +69469,9 @@ https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=204
 https://thdt.vn/
 #EXTINF:-1 group-title="lokal",BACKUP ANTV
 http://210.210.155.35/qwr9ew/s/s07/01.m3u8
+#EXTINF:-1 tvg-id="AXNBlack.us@Romania" tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="Movies",AXN Black (United States) Romania (576i)
+http://92.83.151.161:8808/play/a053/index.m3u8
+#EXTINF:-1,VOV Giao Thông Hà Nội
+http://media.kythuatvov.vn:7025/stream/?n=d318907dbf0a58b118c8
+#EXTINF:-1,Chilhowie Football
+http://69.27.80.134:8000
