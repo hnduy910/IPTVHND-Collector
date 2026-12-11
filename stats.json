@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "collector_version": "1.12",
-  "updated_at_utc": "2026-12-09T12:24:42.478185+00:00",
+  "updated_at_utc": "2026-12-11T06:31:18.111069+00:00",
   "sources": {
-    "total": 6530,
-    "ok": 6530,
+    "total": 6633,
+    "ok": 6633,
     "failed": 0,
-    "newly_discovered": 9,
+    "newly_discovered": 103,
     "removed_after_failure_threshold": 0
   },
   "archive": {
-    "total_tv_video_urls": 28907,
-    "total_urls": 28907,
-    "new_urls": 90,
-    "radio_audio_only_rejected": 1875911,
-    "radio_audio_only_removed": 88,
-    "vietnam": 8510,
-    "movies": 3279,
-    "football": 5043,
-    "sports": 5043,
+    "total_tv_video_urls": 28923,
+    "total_urls": 28923,
+    "new_urls": 102,
+    "radio_audio_only_rejected": 1907754,
+    "radio_audio_only_removed": 86,
+    "vietnam": 8513,
+    "movies": 3280,
+    "football": 5055,
+    "sports": 5055,
     "vietnam_localities_detected": 64,
     "vietnam_by_locality": {
       "an giang": 64,
@@ -44,14 +44,14 @@
       "gia lai": 37,
       "ha giang": 28,
       "ha nam": 27,
-      "ha noi": 114,
+      "ha noi": 113,
       "ha tinh": 48,
       "hai duong": 29,
       "hai phong": 90,
       "hau giang": 29,
       "ho chi minh": 9,
       "hoa binh": 28,
-      "hue": 43,
+      "hue": 45,
       "hung yen": 50,
       "khanh hoa": 55,
       "kien giang": 29,
@@ -63,7 +63,7 @@
       "long an": 26,
       "nam dinh": 24,
       "nghe an": 39,
-      "ninh binh": 49,
+      "ninh binh": 51,
       "ninh thuan": 24,
       "phu tho": 43,
       "phu yen": 20,
@@ -77,7 +77,7 @@
       "tay ninh": 50,
       "thai binh": 25,
       "thai nguyen": 42,
-      "thanh hoa": 71,
+      "thanh hoa": 69,
       "thua thien hue": 19,
       "tien giang": 33,
       "tra vinh": 36,
@@ -87,44 +87,44 @@
       "yen bai": 24
     },
     "groups": {
-      "vtv": 1935,
+      "vtv": 1936,
       "htv": 986,
       "thvl": 176,
       "vtc": 548,
       "sctv": 1201,
-      "vietnam_local": 2705,
-      "vietnam_other": 959,
-      "international_movies": 3153,
-      "international_football": 5003
+      "vietnam_local": 2706,
+      "vietnam_other": 960,
+      "international_movies": 3154,
+      "international_football": 5015
     }
   },
   "live": {
-    "total_tv_video_urls": 1108,
-    "total_urls": 1108,
-    "vietnam": 1031,
-    "football": 22,
-    "movies": 64,
-    "sports": 22,
+    "total_tv_video_urls": 1138,
+    "total_urls": 1138,
+    "vietnam": 1056,
+    "football": 24,
+    "movies": 68,
+    "sports": 24,
     "groups": {
-      "vtv": 217,
-      "htv": 110,
-      "thvl": 22,
+      "vtv": 219,
+      "htv": 106,
+      "thvl": 21,
       "vtc": 18,
-      "sctv": 105,
-      "vietnam_local": 442,
-      "vietnam_other": 117,
-      "international_movies": 55,
-      "international_football": 22
+      "sctv": 116,
+      "vietnam_local": 454,
+      "vietnam_other": 122,
+      "international_movies": 58,
+      "international_football": 24
     },
     "playlists": {
-      "iptvhnd-vietnam-live.m3u": 1031,
-      "iptvhnd-football-live.m3u": 22,
-      "iptvhnd-movies-live.m3u": 64
+      "iptvhnd-vietnam-live.m3u": 1056,
+      "iptvhnd-football-live.m3u": 24,
+      "iptvhnd-movies-live.m3u": 68
     }
   },
   "vietnam": {
-    "archive": 8510,
-    "live": 1031,
+    "archive": 8513,
+    "live": 1056,
     "localities_detected": 64,
     "by_locality": {
       "an giang": 64,
@@ -150,14 +150,14 @@
       "gia lai": 37,
       "ha giang": 28,
       "ha nam": 27,
-      "ha noi": 114,
+      "ha noi": 113,
       "ha tinh": 48,
       "hai duong": 29,
       "hai phong": 90,
       "hau giang": 29,
       "ho chi minh": 9,
       "hoa binh": 28,
-      "hue": 43,
+      "hue": 45,
       "hung yen": 50,
       "khanh hoa": 55,
       "kien giang": 29,
@@ -169,7 +169,7 @@
       "long an": 26,
       "nam dinh": 24,
       "nghe an": 39,
-      "ninh binh": 49,
+      "ninh binh": 51,
       "ninh thuan": 24,
       "phu tho": 43,
       "phu yen": 20,
@@ -183,7 +183,7 @@
       "tay ninh": 50,
       "thai binh": 25,
       "thai nguyen": 42,
-      "thanh hoa": 71,
+      "thanh hoa": 69,
       "thua thien hue": 19,
       "tien giang": 33,
       "tra vinh": 36,
@@ -194,16 +194,16 @@
     },
     "groups": {
       "VTV": {
-        "archive": 1934,
-        "live": 217
+        "archive": 1935,
+        "live": 219
       },
       "HTV/HTVC": {
         "archive": 879,
-        "live": 88
+        "live": 78
       },
       "THVL": {
         "archive": 183,
-        "live": 21
+        "live": 19
       },
       "VTC": {
         "archive": 439,
@@ -211,96 +211,96 @@
       },
       "SCTV": {
         "archive": 1093,
-        "live": 98
+        "live": 108
       },
       "VTVcab/ON": {
         "archive": 69,
-        "live": 16
+        "live": 17
       },
       "Vietnam local": {
-        "archive": 2652,
-        "live": 437
+        "archive": 2653,
+        "live": 450
       },
       "Vietnam other": {
-        "archive": 1261,
-        "live": 136
+        "archive": 1262,
+        "live": 147
       }
     },
     "health": {
-      "candidates": 8549,
-      "checked": 7582,
-      "live": 1031,
-      "dead": 5345,
-      "timeout": 1167,
+      "candidates": 8551,
+      "checked": 7584,
+      "live": 1056,
+      "dead": 5211,
+      "timeout": 1279,
       "unsupported": 967,
-      "audio_only_rejected": 39,
+      "audio_only_rejected": 38,
       "resolution_rejected": 0,
       "resolution_unknown": 0,
-      "live_rate_percent": 13.6
+      "live_rate_percent": 13.92
     }
   },
   "football": {
-    "archive": 5043,
-    "live": 22,
-    "candidates": 5091,
-    "checked": 5053,
-    "dead": 4048,
-    "timeout": 669,
+    "archive": 5055,
+    "live": 24,
+    "candidates": 5103,
+    "checked": 5065,
+    "dead": 4045,
+    "timeout": 685,
     "unsupported": 38,
     "audio_only_rejected": 48,
     "resolution_rejected": 33,
-    "resolution_unknown": 233,
-    "live_rate_percent": 0.44
+    "resolution_unknown": 230,
+    "live_rate_percent": 0.47
   },
   "movies": {
-    "archive": 3279,
-    "live": 64,
+    "archive": 3280,
+    "live": 68,
     "candidates": 3280,
     "checked": 3188,
-    "dead": 2145,
-    "timeout": 755,
+    "dead": 2133,
+    "timeout": 749,
     "unsupported": 92,
-    "audio_only_rejected": 1,
-    "resolution_rejected": 20,
-    "resolution_unknown": 203,
-    "live_rate_percent": 2.01
+    "audio_only_rejected": 0,
+    "resolution_rejected": 19,
+    "resolution_unknown": 219,
+    "live_rate_percent": 2.13
   },
   "health": {
     "vietnam": {
-      "candidates": 8549,
-      "checked": 7582,
-      "live": 1031,
-      "dead": 5345,
-      "timeout": 1167,
+      "candidates": 8551,
+      "checked": 7584,
+      "live": 1056,
+      "dead": 5211,
+      "timeout": 1279,
       "unsupported": 967,
-      "audio_only_rejected": 39,
+      "audio_only_rejected": 38,
       "resolution_rejected": 0,
       "resolution_unknown": 0,
-      "live_rate_percent": 13.6
+      "live_rate_percent": 13.92
     },
     "football": {
-      "candidates": 5091,
-      "checked": 5053,
-      "live": 22,
-      "dead": 4048,
-      "timeout": 669,
+      "candidates": 5103,
+      "checked": 5065,
+      "live": 24,
+      "dead": 4045,
+      "timeout": 685,
       "unsupported": 38,
       "audio_only_rejected": 48,
       "resolution_rejected": 33,
-      "resolution_unknown": 233,
-      "live_rate_percent": 0.44
+      "resolution_unknown": 230,
+      "live_rate_percent": 0.47
     },
     "movies": {
       "candidates": 3280,
       "checked": 3188,
-      "live": 64,
-      "dead": 2145,
-      "timeout": 755,
+      "live": 68,
+      "dead": 2133,
+      "timeout": 749,
       "unsupported": 92,
-      "audio_only_rejected": 1,
-      "resolution_rejected": 20,
-      "resolution_unknown": 203,
-      "live_rate_percent": 2.01
+      "audio_only_rejected": 0,
+      "resolution_rejected": 19,
+      "resolution_unknown": 219,
+      "live_rate_percent": 2.13
     }
   }
 }
