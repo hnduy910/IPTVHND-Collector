@@ -644,6 +644,7 @@
 # 🎵 Âm Nhạc · Dân Ca & Radio Giải Trí (21 kênh)
 ###### NASIONAL ################
 #EXTM3U url-tvg=http://help.a1.by/_files/TelecomTV/TelecomTVepg/xmltv.zip
+# 更新时间: 2026-12-13 11:35:40　频道数: 777　线路数: 1024
 #EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="General",An Giang TV1 (1080p) [Geo-blocked]
 https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
 #EXTINF:-1 tvg-id="AnGiangTV2.vn@SD" tvg-logo="https://i.imgur.com/efrauLr.png" group-title="Entertainment",An Giang TV2 (1080p) [Geo-blocked]
@@ -69476,8 +69477,6 @@ https://directo.huelvatv.com/memfs/0dec2061-5983-4369-95c7-3636aa08975b.m3u8
 http://186.33.57.100:8000/play/a1st/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
 https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
-#EXTINF:-1,Universo Musical Villa Pehuenia
-https://stream.zeno.fm/khgfwxvh308uv
 #EXTINF:-1 tvg-id="ONStyleTV.vn@SD" tvg-country="VN" group-title="Lifestyle",ON Style TV
 http://dvrfl05.bozztv.com/vch_vchannel10/index.m3u8
 #EXTINF:-1 tvg-chno="240" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Brighton vs AS Monaco 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Live Events",[UEFA Conference League] Brighton vs AS Monaco 2 (FAWA)
@@ -69520,3 +69519,13 @@ http://193.47.62.59/hls/DRRRA.m3u8|Referer=http%3A//www.fawanews.sc/&Origin=http
 https://chatgpt.hereisman.net/playlist/54923/load-playlist|Referer=https%3A//gooz.aapmains.net/new-stream-embed/54923%3Fad%3D111&Origin=https%3A//gooz.aapmains.net/new-stream-embed/54923%3Fad%3D111&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="HuelvaTV.es@SD" tvg-logo="https://i.imgur.com/hEnpvKj.png" group-title="General",Huelva TV (1080p)
 https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8
+#EXTINF:-1 tvg-id="CanalCostaHuelva.es@SD" tvg-logo="https://i.imgur.com/ap4FmYb.png" group-title="Undefined",CanalCosta Huelva (1080p)
+https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" tvg-logo="https://i.imgur.com/JiWBsLQ.png" group-title="Movies;Series",HBO 2 Central Europe HD (1080p) [Geo-blocked]
+http://141.94.193.53/HBO2_HD/index.m3u8
+#EXTINF:-1 tvg-id="HBO3CentralEurope.hu@HD" tvg-logo="https://i.imgur.com/3QIHh2V.png" group-title="Movies;Series",HBO 3 Central Europe HD (1080p) [Geo-blocked]
+http://141.94.193.53/HBO3_HD/index.m3u8
+#EXTINF:-1 tvg-id="HBOCentralEurope.hu@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Movies",HBO Central Europe HD (1080p) [Geo-blocked]
+http://141.94.193.53/HBO_HD/index.m3u8
+#EXTINF:-1 tvg-id="onsportsplus" tvg-logo="https://static.wikia.nocookie.net/266c4724-1568-42cf-9f48-84eadbd5653f/scale-to-width/755" group-title="VTVCab",ON Sports+
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8#EXTINF:-1 tvg-id="onviedramas" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/30/ON_Vie_Dramas.png/revision/latest?cb=20240816025529&path-prefix=vi" group-title="VTVCab",ON Vie Dramas
