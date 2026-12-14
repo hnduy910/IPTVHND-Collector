@@ -645,6 +645,13 @@
 ###### NASIONAL ################
 #EXTM3U url-tvg=http://help.a1.by/_files/TelecomTV/TelecomTVepg/xmltv.zip
 # 更新时间: 2026-12-13 11:35:40　频道数: 777　线路数: 1024
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz" tvg-shift="0" deinterlace="-1"
+## Lista IPTV Romania - agregata automat
+## Generat automat: 2026-12-13 18:34 UTC  |  Functionale: 167  |  De testat: 46
+## Surse: curated, free-tv-ro, iptv-org-ro, override
+## Nu se stocheaza fisiere video; doar linkuri publice. Vezi README (nota legala).
+#############################################
+## Generale
 #EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="General",An Giang TV1 (1080p) [Geo-blocked]
 https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
 #EXTINF:-1 tvg-id="AnGiangTV2.vn@SD" tvg-logo="https://i.imgur.com/efrauLr.png" group-title="Entertainment",An Giang TV2 (1080p) [Geo-blocked]
@@ -69529,3 +69536,7 @@ http://141.94.193.53/HBO3_HD/index.m3u8
 http://141.94.193.53/HBO_HD/index.m3u8
 #EXTINF:-1 tvg-id="onsportsplus" tvg-logo="https://static.wikia.nocookie.net/266c4724-1568-42cf-9f48-84eadbd5653f/scale-to-width/755" group-title="VTVCab",ON Sports+
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8#EXTINF:-1 tvg-id="onviedramas" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/30/ON_Vie_Dramas.png/revision/latest?cb=20240816025529&path-prefix=vi" group-title="VTVCab",ON Vie Dramas
+#EXTINF:-1,VietNam
+https://stream.zeno.fm/2141ytrbn48uv
+#EXTINF:-1 tvg-logo="HBO Family.jpg" group-title="CINE",HBO Family
+rtmp://50.7.28.194/app playpath=16091?MTQyMDQzNDMzNTs0NzBiMDRkZDg1MTkyZDI5MTc2ZmZiMzdmNjU5YjQ4Mw== swfUrl=http://cdn.shidurlive.com/player.swf live=1 pageUrl=http://www.shidurlive.com/stream/4e6a4d324d545a6c4e7a51324f545a6c4e6a5932597a59784e7a4d3d/05029dbdd4bfd
