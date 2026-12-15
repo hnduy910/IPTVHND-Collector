@@ -652,6 +652,8 @@
 ## Nu se stocheaza fisiere video; doar linkuri publice. Vezi README (nota legala).
 #############################################
 ## Generale
+#EXTM3U tvg-updated="2026-12-14T13:34:41+00:00"
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
 #EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="General",An Giang TV1 (1080p) [Geo-blocked]
 https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
 #EXTINF:-1 tvg-id="AnGiangTV2.vn@SD" tvg-logo="https://i.imgur.com/efrauLr.png" group-title="Entertainment",An Giang TV2 (1080p) [Geo-blocked]
@@ -69482,8 +69484,6 @@ http://92.83.151.161:8808/play/a053/index.m3u8
 https://directo.huelvatv.com/memfs/0dec2061-5983-4369-95c7-3636aa08975b.m3u8
 #EXTINF:-1 tvg-id="VTVPlus.uy@SD" tvg-logo="https://i.imgur.com/nlHDv90.png" group-title="Sports",VTV Plus (1080p)
 http://186.33.57.100:8000/play/a1st/index.m3u8
-#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
-https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
 #EXTINF:-1 tvg-id="ONStyleTV.vn@SD" tvg-country="VN" group-title="Lifestyle",ON Style TV
 http://dvrfl05.bozztv.com/vch_vchannel10/index.m3u8
 #EXTINF:-1 tvg-chno="240" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Brighton vs AS Monaco 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Live Events",[UEFA Conference League] Brighton vs AS Monaco 2 (FAWA)
@@ -69540,3 +69540,207 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8#EXTI
 https://stream.zeno.fm/2141ytrbn48uv
 #EXTINF:-1 tvg-logo="HBO Family.jpg" group-title="CINE",HBO Family
 rtmp://50.7.28.194/app playpath=16091?MTQyMDQzNDMzNTs0NzBiMDRkZDg1MTkyZDI5MTc2ZmZiMzdmNjU5YjQ4Mw== swfUrl=http://cdn.shidurlive.com/player.swf live=1 pageUrl=http://www.shidurlive.com/stream/4e6a4d324d545a6c4e7a51324f545a6c4e6a5932597a59784e7a4d3d/05029dbdd4bfd
+#EXTINF:-1 tvg-id="Cinemax.br@SD" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Movies",Cinemax (Brazil) (720p)
+https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
+#EXTINF:-1 tvg-id="CinemaxAsia.sg@HD" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="Movies",Cinemax Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
+#EXTINF:-1 tvg-id="HBO2.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Movies;Series",HBO 2 (Brazil) (720p)
+https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO.br@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Movies;Series",HBO (Brazil) HD (720p)
+https://streaming.sattvgo.com.br/HBO/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOAsia.sg@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="Movies",HBO Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+#EXTINF:-1 tvg-id="HBOFamily.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Family",HBO Family (720p)
+https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOMundi.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png" group-title="Movies",HBO Mundi (720p)
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOPop.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png" group-title="Movies",HBO Pop (720p)
+https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOSignature.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" group-title="Movies",HBO Signature (720p)
+https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOPlus.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Undefined",HBO+ (720p)
+https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="Movies",Star Movies Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="Undefined",TCM Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8
+#EXTINF:-1,Chilhowie Football
+http://69.27.80.134:8000
+#EXTINF:-1,GR: TCM
+https://ch.iptvmate.net/c26d2fc9f9d979cc146e14e429db031c.m3u8
+#EXTINF:-1 tvg-id="italyseriecbarlettavssorrento" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Barletta 🇮🇹 vs Sorrento 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barletta_vs_Sorrento.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Barletta 🇮🇹 vs Sorrento 🇮🇹 (19:30)
+https://thedaddy.li/watch.php?id=6
+#EXTINF:-1 tvg-id="italyserieclatinavslivorno" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Latina 🇮🇹 vs Livorno 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Latina_vs_Livorno.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Latina 🇮🇹 vs Livorno 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=7
+#EXTINF:-1 tvg-id="SONY.TEN.2" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Kerala_Blasters_vs_RoundGlass_Punjab.png",[Soccer] 2026-12-14 14:00 - India - Indian Super League - Kerala Blasters vs RoundGlass Punjab (SONY TEN 2)
+https://cdnlivetv.tv/api/v1/channels/player/?name=SONY%20TEN%202&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="KTV.Sport" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Kuwait_vs_Al_Fahaheel.png",[Soccer] 2026-12-14 14:20 - Kuwait Premier League - Al Kuwait vs Al Fahaheel (KTV Sport)
+https://cdnlivetv.tv/api/v1/channels/player/?name=KTV%20Sport&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ON.Sport.Plus.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Smouha_vs_Zamalek.png",[Soccer] 2026-12-14 15:00 - Egypt - Egyptian Premier League - Smouha vs Zamalek (ON Sport Plus HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ON%20Sport%20Plus%20HD&code=eg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ON.Sport.MAX.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/ZED_vs_Petrojet.png",[Soccer] 2026-12-14 15:00 - Egypt - Egyptian Premier League - ZED vs Petrojet (ON Sport MAX HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ON%20Sport%20MAX%20HD&code=eg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.1.FHD.KSA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Sadd_vs_Al_Rayyan.png",[Soccer] 2026-12-14 16:00 - Qatar Cup - Al Sadd vs Al Rayyan (VIP beIN SPORTS 1 FHD KSA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%201%20FHD%20KSA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Slavia_Sofia_vs_CSKA_Sofia.png",[Soccer] 2026-12-14 16:00 - Bulgarian Cup - Slavia Sofia vs CSKA Sofia (Diema Sport HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Van_BB_vs_Erokspor.png",[Soccer] 2026-12-14 17:00 - Turkey - 1. Lig - Van BB vs Erokspor (beIN SPORTS 2 FHD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.1.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Paphos_vs_Karmiotissa.png",[Soccer] 2026-12-14 17:00 - Cyprus - First Division - Paphos vs Karmiotissa (Cytavision Sports 1 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%201%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.2.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayer_Leverkusen_W_vs_Koln_W.png",[Soccer] 2026-12-14 17:00 - Germany - Frauen-Bundesliga - Bayer Leverkusen W vs Köln W (DAZN 2 FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%202%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gaziantep_FK_vs_Besiktas.png",[Soccer] 2026-12-14 17:00 - Turkey - Super Lig - Gaziantep FK vs Beşiktaş (beIN SPORTS 1 FHD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.1.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gaziantep_FK_vs_Besiktas.png",[Soccer] 2026-12-14 17:00 - Turkey - Super Lig - Gaziantep FK vs Beşiktaş (Sport TV 1 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.5.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gaziantep_FK_vs_Besiktas.png",[Soccer] 2026-12-14 17:00 - Turkey - Super Lig - Gaziantep FK vs Beşiktaş (beIN Sports Max 5 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%205%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Sports.2.Argentina.HD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gaziantep_FK_vs_Besiktas.png",[Soccer] 2026-12-14 17:00 - Turkey - Super Lig - Gaziantep FK vs Beşiktaş (Fox Sports 2 Argentina HD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%202%20Argentina%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.3.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gaziantep_FK_vs_Besiktas.png",[Soccer] 2026-12-14 17:00 - Turkey - Super Lig - Gaziantep FK vs Beşiktaş (Prima Sport 3 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%203%20FHD&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.2.FHD.KSA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gaziantep_FK_vs_Besiktas.png",[Soccer] 2026-12-14 17:00 - Turkey - Super Lig - Gaziantep FK vs Beşiktaş (VIP beIN SPORTS 2 FHD KSA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%202%20FHD%20KSA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.1.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gaziantep_FK_vs_Besiktas.png",[Soccer] 2026-12-14 17:00 - Turkey - Super Lig - Gaziantep FK vs Beşiktaş (Sport 1 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%201%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TVP.Sport.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chrobry_G_ogow_vs_Stal_Rzeszow.png",[Soccer] 2026-12-14 17:00 - Poland - I Liga - Chrobry Głogów vs Stal Rzeszów (TVP Sport FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TVP%20Sport%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.1.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (DAZN 1 FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Sportkanalen.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (TV4 Sportkanalen SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Sportkanalen%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.2.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (Sport TV 2 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (MatchTV RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Match.Football.1.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (Match Football 1 RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Match%20Football%201%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Eleven.Sports.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (Eleven Sports 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Eleven%20Sports%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.4.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (Cytavision Sports 4 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (Ziggo Sport FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.3.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (Max Sport 3 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.Primera.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (ESPN 2 Primera FHD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20Primera%20FHD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (Digi Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (Prima Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.3.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atalanta_vs_Genoa.png",[Soccer] 2026-12-14 17:30 - Italy - Serie A - Atalanta vs Genoa (Sport 3 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%203%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Otelul_vs_Petrolul_52.png",[Soccer] 2026-12-14 17:30 - Romania - Liga I - Oţelul vs Petrolul 52 (Digi Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Otelul_vs_Petrolul_52.png",[Soccer] 2026-12-14 17:30 - Romania - Liga I - Oţelul vs Petrolul 52 (Prima Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Sport.3.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Piast_Gliwice_vs_Zag_ebie_Lubin.png",[Soccer] 2026-12-14 18:00 - Poland - Ekstraklasa - Piast Gliwice vs Zagłębie Lubin (Canal+ Sport 3 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Sport.5.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Piast_Gliwice_vs_Zag_ebie_Lubin.png",[Soccer] 2026-12-14 18:00 - Poland - Ekstraklasa - Piast Gliwice vs Zagłębie Lubin (Canal+ Sport 5 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%205%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.3.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Teplice_vs_Sparta_Praha.png",[Soccer] 2026-12-14 18:00 - Czech Republic - 1. liga - Teplice vs Sparta Praha (Polsat Sport 3 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.2.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hapoel_Haifa_vs_Hapoel_Be_er_Sheva.png",[Soccer] 2026-12-14 18:00 - Israel - Ligat Ha'Al - Hapoel Haifa vs Hapoel Be'er Sheva (Sport 2 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="BENFICA.TV.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_II_vs_Vizela.png",[Soccer] 2026-12-14 18:00 - Portugal - Segunda liga - Benfica II vs Vizela (BENFICA TV FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=BENFICA%20TV%20FHD%20PT&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.3.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Felgueiras_1932_vs_Torreense.png",[Soccer] 2026-12-14 18:45 - Portugal - Segunda liga - Felgueiras 1932 vs Torreense (Sport TV 3 HD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%203%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Emmen_vs_Helmond_Sport.png",[Soccer] 2026-12-14 19:00 - Netherlands - Eerste Divisie - Emmen vs Helmond Sport (ESPN 2 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.1.ULTRA..HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Volendam_vs_Eindhoven.png",[Soccer] 2026-12-14 19:00 - Netherlands - Eerste Divisie - Volendam vs Eindhoven (ESPN 1 ULTRA  HD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%201%20ULTRA%20%20HD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Juventus_vs_Monza.png",[Soccer] 2026-12-14 19:45 - Italy - Serie A - Juventus vs Monza (Polsat Sport 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Fotboll.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Juventus_vs_Monza.png",[Soccer] 2026-12-14 19:45 - Italy - Serie A - Juventus vs Monza (TV4 Fotboll SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Fotboll%20SE&code=se&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.2.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Juventus_vs_Monza.png",[Soccer] 2026-12-14 19:45 - Italy - Serie A - Juventus vs Monza (Ziggo Sport 2 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV2.Sport.X.HD.DK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Juventus_vs_Monza.png",[Soccer] 2026-12-14 19:45 - Italy - Serie A - Juventus vs Monza (TV2 Sport X HD DK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%20X%20HD%20DK&code=dk&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sochaux_vs_Montpellier.png",[Soccer] 2026-12-14 19:45 - France - Ligue 2 - Sochaux vs Montpellier (beIN SPORTS 1 FR FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.5.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sochaux_vs_Montpellier.png",[Soccer] 2026-12-14 19:45 - France - Ligue 2 - Sochaux vs Montpellier (VIP beIN SPORTS 5 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%205%20FHD&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Xtra.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sochaux_vs_Montpellier.png",[Soccer] 2026-12-14 19:45 - France - Ligue 2 - Sochaux vs Montpellier (beIN Sports Xtra FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Xtra%20FHD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Premier.League.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Premier League FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Premier%20League%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Main Event FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.8.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport 8 NZ)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%208%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Premier.League.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport Premier League FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Premier%20League%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Foot.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Foot HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.3.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 3 FHD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%203%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.3.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 3 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%203%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.1.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (DAZN 1 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Premium.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (V Sport Premium SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Premium%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Nova.Sports.Prime.FHD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (Nova Sports Prime FHD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20Sports%20Prime%20FHD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.Brasil.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (ESPN Brasil HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Brasil%20HD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (ESPN FHD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20FHD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Tottenham_Hotspur.png",[Soccer] 2026-12-14 20:00 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema Sport 2 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.La.Liga.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (DAZN La Liga FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%20La%20Liga%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Viaplay.Sports.1.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (Viaplay Sports 1 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%201%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Premier.Sports.1.Ireland.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (Premier Sports 1 Ireland FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20Ireland%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.Deportes.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (ESPN Deportes US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Deportes%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Match.Football.2.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (Match Football 2 RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Match%20Football%202%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.2.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (DAZN 2 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Sport.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (Canal+ Sport FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="CANAL+.SPORT.6.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (CANAL+ SPORT 6 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=CANAL%2B%20SPORT%206%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.4.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (Max Sport 4 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%204%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.3.HD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Celta_de_Vigo.png",[Soccer] 2026-12-14 20:00 - Spain - La Liga - Espanyol vs Celta de Vigo (Digi Sport 3 HD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%203%20HD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_Braga.png",[Soccer] 2026-12-14 20:15 - Portugal - Primeira Liga - Benfica vs Sporting Braga (beIN SPORTS 2 FR FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Eleven.Sports.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_Braga.png",[Soccer] 2026-12-14 20:15 - Portugal - Primeira Liga - Benfica vs Sporting Braga (Eleven Sports 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Eleven%20Sports%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Match.Football.3.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_Braga.png",[Soccer] 2026-12-14 20:15 - Portugal - Primeira Liga - Benfica vs Sporting Braga (Match Football 3 RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Match%20Football%203%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.4.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_Braga.png",[Soccer] 2026-12-14 20:15 - Portugal - Primeira Liga - Benfica vs Sporting Braga (beIN SPORTS 4 FHD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%204%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.7.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_Braga.png",[Soccer] 2026-12-14 20:15 - Portugal - Primeira Liga - Benfica vs Sporting Braga (Cytavision Sports 7 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%207%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.4.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_Braga.png",[Soccer] 2026-12-14 20:15 - Portugal - Primeira Liga - Benfica vs Sporting Braga (ESPN 4 HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%204%20HD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.3.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_Braga.png",[Soccer] 2026-12-14 20:15 - Portugal - Primeira Liga - Benfica vs Sporting Braga (Ziggo Sport 3 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%203%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportdigital.Fussball.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_Braga.png",[Soccer] 2026-12-14 20:15 - Portugal - Primeira Liga - Benfica vs Sporting Braga (Sportdigital Fussball FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportdigital%20Fussball%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.4.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_Braga.png",[Soccer] 2026-12-14 20:15 - Portugal - Primeira Liga - Benfica vs Sporting Braga (Digi Sport 4 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%204%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="youtube正在直播",🔴 Juventus vs Monza LIVE | Serie A 2026/27 / Full Match eFootball Simulation
+https://www.youtube.com/watch?v=FoKSL9sFb2g
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="youtube正在直播",🔴 LIVE FOOTBALL : คืนนี้!! น้องไก่ บุกเช็คเกลียวเสือน้อย ศึกนี้ใครจะคว้าชัย!! มาลุ้นไปด้วยกันจร้า
+https://www.youtube.com/watch?v=F116VEX7Yzg
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="youtube正在直播",HULL CITY VS TOTTENHAM HOTSPUR LIVE | Premier League Watchalong @spurskingstv
+https://www.youtube.com/watch?v=tqS-pfFyPrI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/bXZIFz-7RI25EGhxN-2lk7xIJtPbwPrFwcNguj_0-LDoXIsxwsptsTYSXEBezffvh0Y0K2Xa4A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Viva el Futbol Official
+https://www.youtube.com/watch?v=YY3ezz8FLl8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_l-lpJZgRmtbC_miuZUO12c_YcMlk25mcHJuym3lwNxfXI=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Desde la Cancha Fútbol
+https://www.youtube.com/watch?v=yFOsQkdA7D4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/2xaDux2-_rgstKa3QsIo00dvo5kSDLls4Ks3tDpN1EKnC5rtZKS_E5f6hEjxbAVwoJnfZvxmuw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Football Fans Tribe
+https://www.youtube.com/watch?v=TAaPZ4rNYnA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mz2NY5R_NKNZI3TlPLMmtpIjg7NjcJVB-77TkR-LjSgQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Florida State Football - Warchant TV
+https://www.youtube.com/watch?v=07qM3I3h7To
