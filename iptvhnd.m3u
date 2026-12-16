@@ -69744,3 +69744,7 @@ https://www.youtube.com/watch?v=yFOsQkdA7D4
 https://www.youtube.com/watch?v=TAaPZ4rNYnA
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mz2NY5R_NKNZI3TlPLMmtpIjg7NjcJVB-77TkR-LjSgQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Florida State Football - Warchant TV
 https://www.youtube.com/watch?v=07qM3I3h7To
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="Movies",TCM Middle East (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
+https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
