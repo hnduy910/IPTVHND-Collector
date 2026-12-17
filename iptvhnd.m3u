@@ -68637,8 +68637,6 @@ http://ott3.nethubtv.vn/live/hatinhtv/chunklist_2.m3u8
 http://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8
 #EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://iptv.yang-1989.xyz/logo/CINEMAX.webp" group-title="•台灣「Relay」" genre="•台灣「Relay」" ,CINEMAX「Relay」
 https://iptv.yang-1989.xyz/tw/ehnvtp.m3u8
-#EXTINF:-1,Vietnam War Rock
-https://stream.zeno.fm/g91qxch7gv8uv
 #EXTINF:-1 tvg-id="VTV3.vn@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/VTV3_logo_07-09-2026.png/960px-VTV3_logo_07-09-2026.png" group-title="Undefined",VTV3 (576p)
 http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
 #EXTINF:-1 group-title="Rutube (VPN)",Sky Sports Premier League
@@ -69752,8 +69750,6 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 https://cdnbarinas.tvzamora.com/antv/index.m3u8
 #EXTINF:-1 tvg-id="TCMMiddleEast.us" tvg-chno="11327" tvg-name="TCM Middle East" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" tvg-country="US" tvg-language="eng" group-title="Movies" nexus-score="100",TCM Middle East (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/
 #EXTINF:-1 tvg-id="2054" tvg-name="SCTV2" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/sctv2.png" group-title="四川",四川文化旅游高清
 http://iptv.walkcs.com:6868/rtp/239.94.0.70:5140
 #EXTINF:-1 tvg-id="2055" tvg-name="SCTV3" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/sctv3.png" group-title="四川",四川经济高清
@@ -70368,3 +70364,11 @@ http://dinhdong.ddns.net:13579/udp/225.1.4.172:30120
 http://dinhdong.ddns.net:13579/udp/225.1.4.174:30120
 #EXTINF:0 tvg-id="" group-title="FPT Service" tvg-logo="https://i.imgur.com/MvdzZwM.png",VTV1 HD HEVC
 http://dinhdong.ddns.net:13579/udp/225.1.3.241:30120
+#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
+https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
+#EXTINF:-1,Universo Musical Villa Pehuenia
+https://stream.zeno.fm/khgfwxvh308uv
+#EXTINF:-1,VOV Giao Thông Hà Nội
+http://media.kythuatvov.vn:7025/stream/?n=d318907dbf0a58b118c8
+#EXTINF:-1,Hit Huesca
+http://stm1.emiteonline.com:8003/hitradio
