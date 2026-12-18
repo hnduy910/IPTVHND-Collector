@@ -70364,9 +70364,15 @@ http://dinhdong.ddns.net:13579/udp/225.1.4.172:30120
 http://dinhdong.ddns.net:13579/udp/225.1.4.174:30120
 #EXTINF:0 tvg-id="" group-title="FPT Service" tvg-logo="https://i.imgur.com/MvdzZwM.png",VTV1 HD HEVC
 http://dinhdong.ddns.net:13579/udp/225.1.3.241:30120
-#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
-https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/?n=d318907dbf0a58b118c8
 #EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="Movies",TCM Cinema (720p)
 http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-chno="9887" tvg-name="Sony Movies Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-country="US" tvg-language="spa" group-title="Movies" nexus-score="100",Sony Movies Latin America (1080p)
+https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
+#EXTINF:-1,Vietnam War Rock
+https://stream.zeno.fm/g91qxch7gv8uv
+#EXTINF:-1 tvg-id="italyseriecmonopolivspicerno" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Monopoli 🇮🇹 vs Picerno 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Monopoli_vs_Picerno.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Monopoli 🇮🇹 vs Picerno 🇮🇹 (19:30)
+https://thedaddy.li/watch.php?id=157
+#EXTINF:-1 tvg-id="italyseriecscafatesevssavoia" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Scafatese 🇮🇹 vs Savoia 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Scafatese_vs_Savoia.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Scafatese 🇮🇹 vs Savoia 🇮🇹 (19:30)
+https://thedaddy.li/watch.php?id=158
+#EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=86
