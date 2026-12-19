@@ -656,6 +656,9 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
 #EXTM3U url-tvg="http://lichphatsong.site/schedule/epg.xml. gz"
 # 更新时间: 2026-12-17 13:04:56　频道数: 1175　线路数: 1324
+#EXTM3U url-tvg="https://epg.io.vn/epg.xml,http://lichphatsong.xyz/schedule/epg.xml,https://lichphatsong.io.vn/epg.xml"
+# Vietnam IPTV Playlist by @vhd0. Update at 2026-12-19 07:35:52 (Asia/Ho_Chi_Minh)
+# 更新时间: 2026-12-20 00:39:43　频道数: 1135　线路数: 1276
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Stingray Soccer Anthems (1080p)
 https://lotus.stingray.com/manifest/ose-347ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-logo="https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png" tvg-country="UK" tvg-language="eng" group-title="Sports" nexus-score="70",Strongman Champions League (1080p)

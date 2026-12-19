@@ -656,6 +656,9 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
 #EXTM3U url-tvg="http://lichphatsong.site/schedule/epg.xml. gz"
 # 更新时间: 2026-12-17 13:04:56　频道数: 1175　线路数: 1324
+#EXTM3U url-tvg="https://epg.io.vn/epg.xml,http://lichphatsong.xyz/schedule/epg.xml,https://lichphatsong.io.vn/epg.xml"
+# Vietnam IPTV Playlist by @vhd0. Update at 2026-12-19 07:35:52 (Asia/Ho_Chi_Minh)
+# 更新时间: 2026-12-20 00:39:43　频道数: 1135　线路数: 1276
 #EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="General",An Giang TV1 (1080p) [Geo-blocked]
 https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
 #EXTINF:-1 tvg-id="AnGiangTV2.vn@SD" tvg-logo="https://i.imgur.com/efrauLr.png" group-title="Entertainment",An Giang TV2 (1080p) [Geo-blocked]
@@ -66380,8 +66383,6 @@ https://dlive.sx/watch.php?id=151
 https://dlive.sx/watch.php?id=152
 #EXTINF:-1 tvg-id="italyserieafiorentinavsjuventus" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Fiorentina 🇮🇹 vs Juventus 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Fiorentina_vs_Juventus.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Fiorentina 🇮🇹 vs Juventus 🇮🇹 (19:45)
 https://dlive.sx/watch.php?id=157
-#EXTINF:-1,Discoteca Brasileira
-https://stream.zeno.fm/r4ahfqwarm0uv
 #EXTINF:-1,futbol pacion
 https://stream.zeno.fm/cipuwuavk8pvv
 #EXTINF:-1,Hipica y Futbol Pasion de Multitudes
@@ -69536,8 +69537,6 @@ http://141.94.193.53/HBO3_HD/index.m3u8
 http://141.94.193.53/HBO_HD/index.m3u8
 #EXTINF:-1 tvg-id="onsportsplus" tvg-logo="https://static.wikia.nocookie.net/266c4724-1568-42cf-9f48-84eadbd5653f/scale-to-width/755" group-title="VTVCab",ON Sports+
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8#EXTINF:-1 tvg-id="onviedramas" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/30/ON_Vie_Dramas.png/revision/latest?cb=20240816025529&path-prefix=vi" group-title="VTVCab",ON Vie Dramas
-#EXTINF:-1,VietNam
-https://stream.zeno.fm/2141ytrbn48uv
 #EXTINF:-1 tvg-logo="HBO Family.jpg" group-title="CINE",HBO Family
 rtmp://50.7.28.194/app playpath=16091?MTQyMDQzNDMzNTs0NzBiMDRkZDg1MTkyZDI5MTc2ZmZiMzdmNjU5YjQ4Mw== swfUrl=http://cdn.shidurlive.com/player.swf live=1 pageUrl=http://www.shidurlive.com/stream/4e6a4d324d545a6c4e7a51324f545a6c4e6a5932597a59784e7a4d3d/05029dbdd4bfd
 #EXTINF:-1 tvg-id="Cinemax.br@SD" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Movies",Cinemax (Brazil) (720p)
@@ -70382,8 +70381,6 @@ http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
 #EXTINF:-1 tvg-id="TCM.es@SD" tvg-logo="https://i.imgur.com/juCNJxd.png" group-title="Movies",TCM (Spain) (1080p)
 http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/
 #EXTINF:-1 tvg-chno="236" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA American Football] Alabama vs Cincinnati Bearcats (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA American Football] Alabama vs Cincinnati Bearcats (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -70438,3 +70435,35 @@ https://edge3.candyshop.st/live3/tv401938809/index.m3u8?st=BVmG0eljJd0wh75sc4TJv
 https://chatgpt.hereisman.net/playlist/62904/load-playlist-multi|Referer=https%3A//gooz.aapmains.net/new-stream-embed/62904%3Fad%3D111&Origin=https%3A//gooz.aapmains.net/new-stream-embed/62904%3Fad%3D111&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="374" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA American Football] Brigham Young vs Indiana (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA American Football] Brigham Young vs Indiana (FAWA)
 http://193.47.62.52/hls/T666AAAA.m3u8|Referer=http%3A//www.fawanews.sc/&Origin=http%3A//www.fawanews.sc/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36
+#EXTINF:-1 tvg-id="TCM.us" tvg-chno="9958" tvg-name="TCM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" tvg-country="US" tvg-language="eng" group-title="Classic" nexus-score="100",TCM (432p)
+https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_3_1928000.m3u8
+#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
+https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
+#EXTINF:-1,talkSPORT: Barclays Premier League (English)
+http://live.talksport.com/channel1m-en
+#EXTINF:-1,Premier League 2 (English)
+http://live.talksport.com/channel2m-en
+#EXTINF:-1,Premier League 3 (English)
+http://live.talksport.com/channel3m-en
+#EXTINF:-1,Premier League 4 (English)
+http://live.talksport.com/channel4m-en
+#EXTINF:-1,Premier League 5 (English)
+http://live.talksport.com/channel5m-en
+#EXTINF:-1,Premier League 6 (English)
+http://live.talksport.com/channel6m-en
+#EXTINF:-1,Premier League 7 (English)
+http://live.talksport.com/channel7m-en
+#EXTINF:-1,Premier League 8 (English)
+http://live.talksport.com/channel8m-en
+#EXTINF:-1,Universo Musical Villa Pehuenia
+https://stream.zeno.fm/khgfwxvh308uv
+#EXTINF:-1,talkSPORT: Barclays Premier League
+https://live.talksport.com/channel1m-en
+#EXTINF:-1,Talksport - Premier League Spanish
+http://live.talksport.com/channel1m-es
+#EXTINF:-1 tvg-id="onsportsplus" tvg-logo="https://static.wikia.nocookie.net/266c4724-1568-42cf-9f48-84eadbd5653f/scale-to-width/755" group-title="VTVCab",ON Sports+
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8
+#EXTINF:-1 tvg-id="vtv7hd" tvg-logo="https://i.imgur.com/mMSyhyc.png" group-title="📺 | VTV",VTV7
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-name="Đắk Lắk TV" group-title="境外其他",Đắk Lắk TV
+http://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
