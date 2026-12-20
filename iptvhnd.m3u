@@ -70439,31 +70439,17 @@ http://193.47.62.52/hls/T666AAAA.m3u8|Referer=http%3A//www.fawanews.sc/&Origin=h
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_3_1928000.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
 https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
-#EXTINF:-1,talkSPORT: Barclays Premier League (English)
-http://live.talksport.com/channel1m-en
-#EXTINF:-1,Premier League 2 (English)
-http://live.talksport.com/channel2m-en
-#EXTINF:-1,Premier League 3 (English)
-http://live.talksport.com/channel3m-en
-#EXTINF:-1,Premier League 4 (English)
-http://live.talksport.com/channel4m-en
-#EXTINF:-1,Premier League 5 (English)
-http://live.talksport.com/channel5m-en
-#EXTINF:-1,Premier League 6 (English)
-http://live.talksport.com/channel6m-en
-#EXTINF:-1,Premier League 7 (English)
-http://live.talksport.com/channel7m-en
-#EXTINF:-1,Premier League 8 (English)
-http://live.talksport.com/channel8m-en
 #EXTINF:-1,Universo Musical Villa Pehuenia
 https://stream.zeno.fm/khgfwxvh308uv
-#EXTINF:-1,talkSPORT: Barclays Premier League
-https://live.talksport.com/channel1m-en
-#EXTINF:-1,Talksport - Premier League Spanish
-http://live.talksport.com/channel1m-es
 #EXTINF:-1 tvg-id="onsportsplus" tvg-logo="https://static.wikia.nocookie.net/266c4724-1568-42cf-9f48-84eadbd5653f/scale-to-width/755" group-title="VTVCab",ON Sports+
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="vtv7hd" tvg-logo="https://i.imgur.com/mMSyhyc.png" group-title="📺 | VTV",VTV7
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/playlist-pre_1080p.m3u8
 #EXTINF:-1 tvg-name="Đắk Lắk TV" group-title="境外其他",Đắk Lắk TV
 http://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
+#EXTINF:-1 tvg-id="VTV.hn@SD" tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="General",VTV (Honduras) (720p)
+https://streaming.onnethn.com/VTV/playlist.m3u8
+#EXTINF:-1,VietNam
+https://stream.zeno.fm/2141ytrbn48uv
+#EXTINF:-1,Discoteca Brasileira
+https://stream.zeno.fm/r4ahfqwarm0uv
