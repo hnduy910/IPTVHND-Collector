@@ -659,6 +659,32 @@
 #EXTM3U url-tvg="https://epg.io.vn/epg.xml,http://lichphatsong.xyz/schedule/epg.xml,https://lichphatsong.io.vn/epg.xml"
 # Vietnam IPTV Playlist by @vhd0. Update at 2026-12-19 07:35:52 (Asia/Ho_Chi_Minh)
 # 更新时间: 2026-12-20 00:39:43　频道数: 1135　线路数: 1276
+#!/bin/sh
+# Author: Stoya
+# Version 0.1 - 10.10.2026
+# 
+# This simple script will generate a M3U playlist out of a specified folder containing media files,
+# and add an URL to the path, so you can use the Playlist in conjunction with a Web Server as a simple Media Streaming System.
+# All files will be scanned by ffprobe to obtain media duration, so please make sure it is installed on your system.
+# On each run, the script will delete the previously generated Playlist file and replace with a new one.
+#########
+# Setup #
+## Name of generated playlist
+## Please specify the folder you would like to scan. Don't add final /. (e.g. /var/www/media )
+## URL you would like to append to the path. Add / at the end. (e.g. https://www.example.com/media/)
+## Uncomment if you would like to replace all spaces in the filenames by underscore, so streaming via http is possible.
+## ATTENTION: This will rename ALL files in the folder (excluding subfolders)
+#find $videopath/ -depth -name "* *" -execdir rename 's/ /_/g' "{}" \;
+## Specify your webservers User and Group. (user:group) You can find out by running ls -l in your www folder.
+## Uncomment if you would like to change ownership of the files to match webservers User and Group.
+#chown $RIGHTS $videopath
+########
+# Code #
+# Removing old M3U Playlist
+# Generate M3U Playlist by scanning media files and extracting duration with ffprobe.
+# Add necessary line to M3U Playlist.
+# Change ownership of Playlist to match http user. Uncomment if not needed.
+#EXTM3U refresh="300"
 #EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="General",An Giang TV1 (1080p) [Geo-blocked]
 https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
 #EXTINF:-1 tvg-id="AnGiangTV2.vn@SD" tvg-logo="https://i.imgur.com/efrauLr.png" group-title="Entertainment",An Giang TV2 (1080p) [Geo-blocked]
@@ -68530,8 +68556,6 @@ http://live-hq.evgcdn.net/live/285eb380a290dab40af8eafb1b05abce703/chunklist.m3u
 http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8
 #EXTINF:-1,Paul Pewitt Football
 https://stream.zeno.fm/0q7expg2bpvtv
-#EXTINF:-1,ONDA MORADA FUTBOL
-https://stream.zeno.fm/78wsc4b8hqzuv
 #EXTINF:-1,Football Scanners
 https://stream.zeno.fm/gebtz2w7sk8uv
 #EXTINF:-1,Vietnamese National People - 48 - Vietnam - news
@@ -70367,8 +70391,6 @@ http://dinhdong.ddns.net:13579/udp/225.1.3.241:30120
 http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-chno="9887" tvg-name="Sony Movies Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-country="US" tvg-language="spa" group-title="Movies" nexus-score="100",Sony Movies Latin America (1080p)
 https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
-#EXTINF:-1,Vietnam War Rock
-https://stream.zeno.fm/g91qxch7gv8uv
 #EXTINF:-1 tvg-id="italyseriecmonopolivspicerno" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Monopoli 🇮🇹 vs Picerno 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Monopoli_vs_Picerno.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Monopoli 🇮🇹 vs Picerno 🇮🇹 (19:30)
 https://thedaddy.li/watch.php?id=157
 #EXTINF:-1 tvg-id="italyseriecscafatesevssavoia" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Scafatese 🇮🇹 vs Savoia 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Scafatese_vs_Savoia.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Scafatese 🇮🇹 vs Savoia 🇮🇹 (19:30)
@@ -70439,8 +70461,6 @@ http://193.47.62.52/hls/T666AAAA.m3u8|Referer=http%3A//www.fawanews.sc/&Origin=h
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_3_1928000.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
 https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
-#EXTINF:-1,Universo Musical Villa Pehuenia
-https://stream.zeno.fm/khgfwxvh308uv
 #EXTINF:-1 tvg-id="onsportsplus" tvg-logo="https://static.wikia.nocookie.net/266c4724-1568-42cf-9f48-84eadbd5653f/scale-to-width/755" group-title="VTVCab",ON Sports+
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="vtv7hd" tvg-logo="https://i.imgur.com/mMSyhyc.png" group-title="📺 | VTV",VTV7
@@ -70455,3 +70475,157 @@ https://stream.zeno.fm/2141ytrbn48uv
 https://stream.zeno.fm/r4ahfqwarm0uv
 #EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Classic;Movies",TCM (United States) (720p)
 http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+#EXTINF:-1 tvg-id="CinemaOne.ph@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png" group-title="Movies",Cinema One (720p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
+#EXTINF:-1 tvg-id="HBOComedy.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/HBO_Comedy_%282014%29.svg/960px-HBO_Comedy_%282014%29.svg.png" group-title="Comedy",HBO Comedy (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Movies",Warner TV (France)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
+http://media.kythuatvov.vn:7023/stream/
+#EXTINF:-1 tvg-chno="183" tvg-id="NFL.Dummy.us" tvg-name="[American Football] Detroit Lions at Minnesota Vikings 1 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[American Football] Detroit Lions at Minnesota Vikings 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-69ace05db6eacd0d8b02.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="184" tvg-id="NFL.Dummy.us" tvg-name="[American Football] Detroit Lions at Minnesota Vikings 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[American Football] Detroit Lions at Minnesota Vikings 2 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-0087d33b47eca1d187aa.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="185" tvg-id="Soccer.Dummy.us" tvg-name="[Australia A-League] Macarthur FC vs Central Coast Mariners (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png" group-title="Live Events",[Australia A-League] Macarthur FC vs Central Coast Mariners (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/55GGG.m3u8
+#EXTINF:-1 tvg-chno="219" tvg-id="Soccer.Dummy.us" tvg-name="[Friendly Match] Carlos Tevez farewell match (FAWA)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",[Friendly Match] Carlos Tevez farewell match (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.50/hls/cacaca.m3u8
+#EXTINF:-1 tvg-chno="381" tvg-id="Football.Dummy.us" tvg-name="[NFL] NFL Redzone (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[NFL] NFL Redzone (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63033?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63033/load-playlist
+#EXTINF:-1 tvg-id="" tvg-name="Planet Football" tvg-logo="" group-title="Sports",Planet Football
+http://127.0.0.1:18970/stream/planet-football.ts
+#EXTINF:-1 tvg-id="sky.sports.premierleague.uk" tvg-name="Sky Sports Premier League" tvg-logo="" group-title="UK Sports",Sky Sports Premier League
+http://127.0.0.1:18970/stream/sky-sports-premier-league.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYgWBaxF_SLg4UIeF8-c1loqQZKfilLVGg68S-nOLzfZW7i1jTgOO8CkdI&s=10" group-title="NASIONAL", ANTV A
+#EXTVLCOPT:http-referrer=https://www.visionplus.id
+#EXTVLCOPT:http-origin=https://www.visionplus.id
+#EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
+https://dsgtq5sngxkde.cloudfront.net/antv/512.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYgWBaxF_SLg4UIeF8-c1loqQZKfilLVGg68S-nOLzfZW7i1jTgOO8CkdI&s=10" group-title="NASIONAL", ANTV B
+#EXTVLCOPT:http-referrer=https://www.visionplus.id
+#EXTVLCOPT:http-origin=https://www.visionplus.id
+#EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
+https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
+#EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://iili.io/JMp31cb.png" group-title="NASIONAL",ANTV C
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://123.253.54.61:8000/hls/a0011/index.m3u8
+#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/indonesia/antv-id.png",ANTV D
+#EXTVLCOPT:http-referrer=https://www.visionplus.id
+#EXTVLCOPT:http-origin=https://www.visionplus.id
+#EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
+https://dsgtq5sngxkde.cloudfront.net/antv/256.m3u8
+#EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/HwXQJXW.png?v=1.0.0.1" group-title="NASIONAL" ,SCTV A
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://astatv.karaa.web.id/api/s/871.m3u8
+#EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/HwXQJXW.png?v=1.0.0.1" group-title="NASIONAL" ,SCTV B
+#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
+https://kitasaudara.my.id/o2.m3u8?id=sctv
+#EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/HwXQJXW.png?v=1.0.0.1" group-title="NASIONAL" ,SCTV C
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://123.253.54.61:8000/hls/a00c/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT3YgKhAMGlkn_9DFUR74KdIPl4oi-qpXTaiLrOa_630grs2jqRjkRd9BI&s=10" group-title="LIGA BOLA DUNIA",BUNDESLIGA 1
+#EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://pulse1.sanseny001.shop/puk4/usergendx3j2x4tqrnd.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT3YgKhAMGlkn_9DFUR74KdIPl4oi-qpXTaiLrOa_630grs2jqRjkRd9BI&s=10" group-title="LIGA BOLA DUNIA",BUNDESLIGA 2
+https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrgrBreVqD2E42kEwHjvpkQC2gXRAldccBMlBDBOa5rSR0YtkgVwGWBunp&s=10" group-title="LIGA BOLA DUNIA", LIGUE 1 A
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs3.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrgrBreVqD2E42kEwHjvpkQC2gXRAldccBMlBDBOa5rSR0YtkgVwGWBunp&s=10" group-title="LIGA BOLA DUNIA",LIGUE 1 B
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrgrBreVqD2E42kEwHjvpkQC2gXRAldccBMlBDBOa5rSR0YtkgVwGWBunp&s=10" group-title="LIGA BOLA DUNIA",LIGUE 1 C
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs5.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGmUO-VY8BIT8wFlIF6WGXZyiKKMyoKCi-81AfjsG0f4M_Y6vcoKYCwvJn&s=10" group-title="LIGA BOLA DUNIA",UCL&EURO 1
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/UK_TNT_SPORTS_1_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGmUO-VY8BIT8wFlIF6WGXZyiKKMyoKCi-81AfjsG0f4M_Y6vcoKYCwvJn&s=10" group-title="LIGA BOLA DUNIA",UCL&EURO 2
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/UK_TNT_SPORTS_2_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGmUO-VY8BIT8wFlIF6WGXZyiKKMyoKCi-81AfjsG0f4M_Y6vcoKYCwvJn&s=10" group-title="LIGA BOLA DUNIA",UCL&EURO 3
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/UK_TNT_SPORTS_4_TV/index.m3u8
+#EXTINF:-1 group-title="WORLD SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzGWd7T-kSZIhze46sRsUcx_juKpC_OscuYpdmAVJ3Q&s=10",ASTRO PREMIER LEAGUE 2
+http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4VDoEHdPWtoOtPPqX-pOAFy8nd1rAIAojJe7h2UAGWyZ3SeI_mfmLKR5N&s=10" group-title="SPORT_PLUS",Strongman Champions League
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; SM-A730F Build/PPR1.180610.011) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.45 Mobile Safari/537.36
+https://rightsboosterltd-scl-1-se.samsung.wurl.tv/3000.m3u8
+########################################################     Movies    ########################################################
+#EXTINF:-1 tvg-id="HBO" group-title="Movies" group-logo="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqw6XSmM0nAu3dpNvT_Lja0iVdWYE5pZKi3kptOigluA&s=10",HBO
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://tv.cloudcdn.me/live.ts?channelId=132161&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="HBOHits" group-title="Movies" group-logo="" tvg-logo="https://i.pinimg.com/736x/a4/88/ee/a488ee2e8b3586bd0fcd5bd81f42b842.jpg",HBO Hits
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="HBOFamily" group-title="Movies" group-logo="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPnjJPgHAQ0mYVcJvY4FzKeiHVZBk345zgNO14TJmxNQ&s=10",HBO Family
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://tv.cloudcdn.me/live.ts?channelId=93779&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="HBOSig" group-title="Movies" group-logo="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRXulIfWT6kIITL2YqCiT9mfQXkHxU4PGBOoWdMbKdLjwwFtxcfPBnFeU&s=10",HBO Signature
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="Cinemax" group-title="Movies" group-logo="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6a/Cinemax_LA.png",Cinemax
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://013tv.com:8080/F12744/346751ce/197964
+#EXTINF:-1 tvg-logo="https://cdn4.mbahnunungonline.net/img/4gNhVWH.png?v=1.1.1.1" group-title="Movies" tvg-id="Warner.id" tvg-name="Warner TV", Warner TV
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://013tv.com:8080/F12744/346751ce/157594
