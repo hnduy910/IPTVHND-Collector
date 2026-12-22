@@ -685,6 +685,7 @@
 # Add necessary line to M3U Playlist.
 # Change ownership of Playlist to match http user. Uncomment if not needed.
 #EXTM3U refresh="300"
+# Vietnam IPTV Playlist by @vhd0. Update at 2026-12-22 07:36:13 (Asia/Ho_Chi_Minh)
 #EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="General",An Giang TV1 (1080p) [Geo-blocked]
 https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
 #EXTINF:-1 tvg-id="AnGiangTV2.vn@SD" tvg-logo="https://i.imgur.com/efrauLr.png" group-title="Entertainment",An Giang TV2 (1080p) [Geo-blocked]
@@ -70459,8 +70460,6 @@ https://chatgpt.hereisman.net/playlist/62904/load-playlist-multi|Referer=https%3
 http://193.47.62.52/hls/T666AAAA.m3u8|Referer=http%3A//www.fawanews.sc/&Origin=http%3A//www.fawanews.sc/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="TCM.us" tvg-chno="9958" tvg-name="TCM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" tvg-country="US" tvg-language="eng" group-title="Classic" nexus-score="100",TCM (432p)
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_3_1928000.m3u8
-#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
-https://video09.logicahost.com.br/tcmcanal10/tcmcanal10/playlist.m3u8
 #EXTINF:-1 tvg-id="onsportsplus" tvg-logo="https://static.wikia.nocookie.net/266c4724-1568-42cf-9f48-84eadbd5653f/scale-to-width/755" group-title="VTVCab",ON Sports+
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="vtv7hd" tvg-logo="https://i.imgur.com/mMSyhyc.png" group-title="📺 | VTV",VTV7
@@ -70631,7 +70630,56 @@ http://013tv.com:8080/F12744/346751ce/157594
 http://190.121.140.222:8081/HTV/index.m3u8
 #EXTINF:-1,Vietnam War Rock
 https://stream.zeno.fm/g91qxch7gv8uv
-#EXTINF:-1,Universo Musical Villa Pehuenia
-https://stream.zeno.fm/khgfwxvh308uv
 #EXTINF:-1,ONDA MORADA FUTBOL
 https://stream.zeno.fm/78wsc4b8hqzuv
+#EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Classic;Movies",TCM (United States) (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="Movies",TCM Cinema (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="Movies",TCM Middle East (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
+# --- Hanoi TV ---
+#EXTINF:-1 tvg-id="hanoi1" group-title="HNTV" tvg-logo="https://hoantran.name.vn/assets/logo/hntv/hanoi1.webp",Hà Nội 1
+https://iptv.hoantran.name.vn/vtv/hanoi1
+#EXTINF:-1 tvg-id="hanoi2" group-title="HNTV" tvg-logo="https://hoantran.name.vn/assets/logo/hntv/hanoi2.webp",Hà Nội 2
+https://iptv.hoantran.name.vn/vtv/hanoi2
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Panregional",TCM Latin America (1080p)
+http://190.121.140.222:8081/TCM/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD",TCM Middle East (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1,HTV3
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/htv3/KenhCoBan.m3u8
+#EXTINF:-1,SCTV8
+https://vmttv.dpdns.org/ https://vips-livecdn.fptplay.net/live/media/event-04/hls_avc_v6/index.m3u8VTVGo/?sctv8
+#EXTINF:-1,TH An Giang 2
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/an-giang-2/KenhCoBan.m3u8
+#EXTINF:-1,TH Cà Mau
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/ca-mau/KenhCoBan.m3u8
+#EXTINF:-1,TH Thừa Thiên Huế
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/hue/KenhCoBan.m3u8
+#EXTINF:-1,HanoiTV1 HD
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/ha-noi-1/KenhCoBan.m3u8
+#EXTINF:-1,HanoiTV2 HD
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/ha-noi-2/KenhCoBan.m3u8
+#EXTINF:-1,TH Hà Tĩnh
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/ha-tinh/KenhCoBan.m3u8
+#EXTINF:-1,TH Lai Châu
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/lai-chau/KenhCoBan.m3u8
+#EXTINF:-1,TH Quảng Ninh 1
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/quang-ninh-1/KenhCoBan.m3u8
+#EXTINF:-1,TH Tuyên Quang
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/tuyen-quang/KenhCoBan.m3u8
+#EXTINF:-1,Đà Nẵng 1
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/da-nang-1/KenhCoBan.m3u8
+#EXTINF:-1,Thanh Hóa
+https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/thanh-hoa/KenhCoBan.m3u8
+#EXTINF:-1 tvg-id="vtv5hdtnb" tvg-logo="https://i.imgur.com/Yf4YMXK.png" group-title="📺 | VTV",VTV5 Tây Nam Bộ
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vtv5hdtn" tvg-logo="https://i.imgur.com/tKidqX2.png" group-title="📺 | VTV",VTV5 Tây Nguyên
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vtv8hd" tvg-logo="https://i.imgur.com/7gPf8KR.png" group-title="📺 | VTV",VTV8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vietnamtoday" tvg-logo="https://i.imgur.com/GSb80Ej.png" group-title="🇻🇳 | Đặc biệt",Vietnam Today
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vietnamtoday/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="tuyenquang" tvg-logo="https://vtvgo-images.vtvdigital.vn/images/20230615/bd1a37f4-0477-481d-b856-409097ba146e.jpg" group-title="🏙️ | Địa phương",Tuyên Quang
+https://live-hq.evgcdn.net/live/2858e0e3ef3174443ae90f26ba4a8f0643f/chunklist.m3u8
