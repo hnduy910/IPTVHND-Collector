@@ -686,6 +686,7 @@
 # Change ownership of Playlist to match http user. Uncomment if not needed.
 #EXTM3U refresh="300"
 # Vietnam IPTV Playlist by @vhd0. Update at 2026-12-22 07:36:13 (Asia/Ho_Chi_Minh)
+#-----------------------Truyền Hình-----------------------------#
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Stingray Soccer Anthems (1080p)
 https://lotus.stingray.com/manifest/ose-347ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-logo="https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png" tvg-country="UK" tvg-language="eng" group-title="Sports" nexus-score="70",Strongman Champions League (1080p)
@@ -723,5 +724,7 @@ https://s7.iptv-24.net/blocked/index.m3u8
 #EXTINF:-1 tvg-id="tv360plus10" group-title="⚽️Football 66" tvg-logo="https://raw.githubusercontent.com/nguyenhung66/logofootball-m3u/main/TV360%2B10football66.png",TV360+10 - Football66
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=tv360-10
+#EXTINF:-1 group-title="Thể thao",360 Bundesliga
+https://vmttv.dpdns.org/tv360/?id=10019
 #EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" group-title="Sports",Radio TV Serie A
 https://tinyurl.com/RadioTVSerieA
