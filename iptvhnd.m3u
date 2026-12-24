@@ -70468,8 +70468,6 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/playlist-pre_1080p.m3u8
 http://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
 #EXTINF:-1 tvg-id="VTV.hn@SD" tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="General",VTV (Honduras) (720p)
 https://streaming.onnethn.com/VTV/playlist.m3u8
-#EXTINF:-1,VietNam
-https://stream.zeno.fm/2141ytrbn48uv
 #EXTINF:-1,Discoteca Brasileira
 https://stream.zeno.fm/r4ahfqwarm0uv
 #EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Classic;Movies",TCM (United States) (720p)
@@ -70691,8 +70689,6 @@ http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="TCM.es@SD" tvg-logo="https://i.imgur.com/juCNJxd.png" group-title="Movies",TCM (Spain) (1080p)
 http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
-#EXTINF:-1,Universo Musical Villa Pehuenia
-https://stream.zeno.fm/khgfwxvh308uv
 #EXTINF:-1 tvg-chno="184" tvg-id="Soccer.Dummy.us" tvg-name="[Egypt Premier League] Smouha vs Pyramids (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png" group-title="Live Events",[Egypt Premier League] Smouha vs Pyramids (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -70771,3 +70767,13 @@ http://193.47.62.50/hls/LFFFAAAQA.m3u8|Referer=http%3A//www.fawanews.sc/&Origin=
 http://193.47.62.55/hls/JRRRAAAA.m3u8|Referer=http%3A//www.fawanews.sc/&Origin=http%3A//www.fawanews.sc/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="295" tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Cup] Erzurumspor vs Antalyaspor (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png" group-title="Live Events",[Turkey Cup] Erzurumspor vs Antalyaspor (FAWA)
 http://193.47.62.55/hls/sjjj.m3u8|Referer=http%3A//www.fawanews.sc/&Origin=http%3A//www.fawanews.sc/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36
+#EXTINF:-1,VOV Giao Thông Hà Nội
+http://media.kythuatvov.vn:7025/stream/
+#EXTINF:-1,Vietnam War Rock
+https://stream.zeno.fm/g91qxch7gv8uv
+#EXTINF:-1,Futbol de Primera
+https://stream-177.surfernetwork.com/5w5d2eqpeg8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1dzVkMmVxcGVnOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkZ6dkNvd1Q0VGtpR1l3ejVnUG8wYUEiLCJpYXQiOjE3OTI0NTg1NDcsImV4cCI6MTc5MjQ1ODYwN30.l1TaB-8-otoiNn8vzi2z_ia0qF3jJzkIVcYB_5WpMh4
+#EXTINF:-1,Futbol De Primera México  - 32 -  -
+https://stream-285.surfernetwork.com/kn8byvtb6uhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrbjhieXZ0YjZ1aHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkdIbUtUSFMzUlgtcFpxZUQ0b0w5dXciLCJpYXQiOjE3OTI1Njg0MjQsImV4cCI6MTc5MjU2ODQ4NH0.HZSM2LJ-pIYVVCFsMYDUdiBFbY_5vN4R9zyWs1BruaY
+#EXTINF:-1,Cai Luong Viet Nam
+https://stream-281.surfernetwork.com/0trm6wrnga0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwdHJtNndybmdhMHV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjBRNVNzWFU2UXhHWUV2Ym82WkViTmciLCJpYXQiOjE3OTI3NDUxNzEsImV4cCI6MTc5Mjc0NTIzMX0.KL9pFmshXPzCDA6Hk0Fb1Ani7iMndyNQJspcZKBHHTI
