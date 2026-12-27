@@ -71397,44 +71397,6 @@ https://sportsbite.org/selfhost/cdn/s-d07ad2c6baaff342b0e3.m3u8?cdn=1|Referer=ht
 https://streaming.onnethn.com/HBO2/playlist.m3u8
 #EXTINF:-1 tvg-id="VSportFootball.se@SD" tvg-logo="https://i.imgur.com/8zupSOw.png" group-title="Sports",V Sport Football (720p)
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
-#EXTINF:-1 group-title="TruyenHinh_2",VOV Giao thông Hà Nội
-https://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/chunklist_w601606653.m3u8
-#EXTINF:-1 group-title="TruyenHinh_2",VOV Giao thông Hồ Chí Minh
-https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist_w1213978008.m3u8
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/
-#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
-http://media.kythuatvov.vn:7023/stream/
-#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
-http://media.kythuatvov.vn:7023/;stream/
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuQTZ7dJbMy7bUpaKXlaY4CvUoxz7IzQasYg&s" group-title="VIỆT NAM",VOV1
-http://media.kythuatvov.vn:7001/listen.pls
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaRy8DNT2EyV0vPm1oye3N2o43VUthJ0_IdA&s" group-title="VIỆT NAM",VOV2
-http://media.kythuatvov.vn:7003/listen.pls
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc0FaMCi9-I6Ni1xsAZ6ReQfQQRvSeCVa2lA&s" group-title="VIỆT NAM",VOV MINORITIES SERVICE HIGHLANDS
-https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://dvw7f7sqjk3ag.cloudfront.net/images/radio/64904.png" group-title="VIỆT NAM",VOV MINORITIES SERVICE MEKONG
-http://media.kythuatvov.vn:8031
-#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio140193_1660315263.jpg" group-title="VIỆT NAM",VOV ENGLISH SERVICE
-https://str.vov.gov.vn/vovlive/vov247vov5English.sdp_aac/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLBmnLZ3-_NqDwr3upo_xYCff3upAVlIRJlw&s" group-title="VIỆT NAM",VOVGT HANOI
-http://media.kythuatvov.vn:7025/listen.pls
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLBmnLZ3-_NqDwr3upo_xYCff3upAVlIRJlw&s" group-title="VIỆT NAM",VOVGT TPHCM
-http://media.kythuatvov.vn:7023/listen.pls
-#EXTINF:-1 tvg-logo="https://i.ibb.co/xtm41Yyp/486609043-9668733523179342-2092789379023659257-n.jpg" group-title="VIỆT NAM",VOV RADIO3260 (VOVGT DUYEN HAI)
-http://media.kythuatvov.vn:7025/
-#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="VIỆT NAM",LAM DONG (FM97MHz)
-http://sohoa.truyenthanhthongminh.vn:80/lamdong
-#EXTINF:-1,Universo Musical Villa Pehuenia
-https://stream.zeno.fm/khgfwxvh308uv
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/?n=d318907dbf0a58b118c8
-#EXTINF:-1,HTV Se Pone Bueno
-https://stream.zeno.fm/ieagybudukavv
-#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
-http://media.kythuatvov.vn:7023/stream/?n=efdca6bd60c5d7184180
-#EXTINF:-1 tvg-id="vov5" group-title="📻 Đài Tiếng Nói Việt Nam (VOV & VOH)" tvg-logo="https://adminmedia.kythuatvov.vn/uploads/images/channels/6eee74c6cd7a6f676e693494a267b930.png" radio="true",VOV5 - Đối Ngoại
-https://str.vov.gov.vn/vovlive/vov5.sdp_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="vtv5hdtnb" group-title="VTV" tvg-logo="https://github.com/teamhday/LogoTV/blob/main/VTV5TNB.png?raw=true",VTV5 Tây Nam Bộ
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="vtvcantho" group-title="VTV" tvg-logo="https://r2.epg.io.vn/2026-09-17/12.png",VTV10
