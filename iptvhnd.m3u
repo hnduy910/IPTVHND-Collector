@@ -68556,8 +68556,6 @@ http://live-hq.evgcdn.net/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8
 http://live-hq.evgcdn.net/live/285eb380a290dab40af8eafb1b05abce703/chunklist.m3u8
 #EXTINF:-1 tvg-id="lamdong2" tvg-logo="https://i.postimg.cc/n99zRFfP/LD2.png" group-title="Địa phương",Lâm Đồng 2
 http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8
-#EXTINF:-1,Paul Pewitt Football
-https://stream.zeno.fm/0q7expg2bpvtv
 #EXTINF:-1,Football Scanners
 https://stream.zeno.fm/gebtz2w7sk8uv
 #EXTINF:-1,Vietnamese National People - 48 - Vietnam - news
@@ -71395,3 +71393,285 @@ http://193.47.62.41/hls/F111AAA.m3u8|Referer=http%3A//www.fawanews.sc/&Origin=ht
 https://sportsbite.org/selfhost/cdn/s-087692636649a2edbe30.m3u8?cdn=1|Referer=https%3A//sportsbite.org&Origin=https%3A//sportsbite.org&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="395" tvg-id="Soccer.Dummy.us" tvg-name="[football] Lincoln City vs. West Bromwich Albion 2 (SPRTSBITE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",[football] Lincoln City vs. West Bromwich Albion 2 (SPRTSBITE)
 https://sportsbite.org/selfhost/cdn/s-d07ad2c6baaff342b0e3.m3u8?cdn=1|Referer=https%3A//sportsbite.org&Origin=https%3A//sportsbite.org&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36
+#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Movies;Series",HBO 2 Latin America (720p)
+https://streaming.onnethn.com/HBO2/playlist.m3u8
+#EXTINF:-1 tvg-id="VSportFootball.se@SD" tvg-logo="https://i.imgur.com/8zupSOw.png" group-title="Sports",V Sport Football (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
+#EXTINF:-1 group-title="TruyenHinh_2",VOV Giao thông Hà Nội
+https://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/chunklist_w601606653.m3u8
+#EXTINF:-1 group-title="TruyenHinh_2",VOV Giao thông Hồ Chí Minh
+https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist_w1213978008.m3u8
+#EXTINF:-1,VOV Giao Thông Hà Nội
+http://media.kythuatvov.vn:7025/stream/
+#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
+http://media.kythuatvov.vn:7023/stream/
+#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
+http://media.kythuatvov.vn:7023/;stream/
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuQTZ7dJbMy7bUpaKXlaY4CvUoxz7IzQasYg&s" group-title="VIỆT NAM",VOV1
+http://media.kythuatvov.vn:7001/listen.pls
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaRy8DNT2EyV0vPm1oye3N2o43VUthJ0_IdA&s" group-title="VIỆT NAM",VOV2
+http://media.kythuatvov.vn:7003/listen.pls
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc0FaMCi9-I6Ni1xsAZ6ReQfQQRvSeCVa2lA&s" group-title="VIỆT NAM",VOV MINORITIES SERVICE HIGHLANDS
+https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvw7f7sqjk3ag.cloudfront.net/images/radio/64904.png" group-title="VIỆT NAM",VOV MINORITIES SERVICE MEKONG
+http://media.kythuatvov.vn:8031
+#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio140193_1660315263.jpg" group-title="VIỆT NAM",VOV ENGLISH SERVICE
+https://str.vov.gov.vn/vovlive/vov247vov5English.sdp_aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLBmnLZ3-_NqDwr3upo_xYCff3upAVlIRJlw&s" group-title="VIỆT NAM",VOVGT HANOI
+http://media.kythuatvov.vn:7025/listen.pls
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLBmnLZ3-_NqDwr3upo_xYCff3upAVlIRJlw&s" group-title="VIỆT NAM",VOVGT TPHCM
+http://media.kythuatvov.vn:7023/listen.pls
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xtm41Yyp/486609043-9668733523179342-2092789379023659257-n.jpg" group-title="VIỆT NAM",VOV RADIO3260 (VOVGT DUYEN HAI)
+http://media.kythuatvov.vn:7025/
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="VIỆT NAM",LAM DONG (FM97MHz)
+http://sohoa.truyenthanhthongminh.vn:80/lamdong
+#EXTINF:-1,Universo Musical Villa Pehuenia
+https://stream.zeno.fm/khgfwxvh308uv
+#EXTINF:-1,VOV Giao Thông Hà Nội
+http://media.kythuatvov.vn:7025/stream/?n=d318907dbf0a58b118c8
+#EXTINF:-1,HTV Se Pone Bueno
+https://stream.zeno.fm/ieagybudukavv
+#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
+http://media.kythuatvov.vn:7023/stream/?n=efdca6bd60c5d7184180
+#EXTINF:-1 tvg-id="vov5" group-title="📻 Đài Tiếng Nói Việt Nam (VOV & VOH)" tvg-logo="https://adminmedia.kythuatvov.vn/uploads/images/channels/6eee74c6cd7a6f676e693494a267b930.png" radio="true",VOV5 - Đối Ngoại
+https://str.vov.gov.vn/vovlive/vov5.sdp_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="vtv5hdtnb" group-title="VTV" tvg-logo="https://github.com/teamhday/LogoTV/blob/main/VTV5TNB.png?raw=true",VTV5 Tây Nam Bộ
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/playlist_720p.m3u8
+#EXTINF:-1 tvg-id="vtvcantho" group-title="VTV" tvg-logo="https://r2.epg.io.vn/2026-09-17/12.png",VTV10
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/playlist_720p.m3u8
+#EXTINF:-1 group-title="VTV" tvg-logo="https://github.com/teamhday/LogoTV/blob/main/VTV3.png?raw=true" tvg-id="vtv3hd",VTV3
+https://flive-llc.fptplay53.net/live/media/vtv3/live247-hls-avc-192/vtv3-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp",VTV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/c0b2ac5577-thumb-vtv2.webp",VTV2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vtv3hd" group-title="VTV" tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/3956c266d1-thumb-vtv3.webp",VTV3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vtv4hd" group-title="VTV" tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d389e6957c-thumb-vtv4.webp",VTV4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vtv5hd" group-title="VTV" tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/cab10a8d2e-thumb-vtv5.webp",VTV5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vtv6hd" group-title="VTV" tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/39a423131f-thumb-vtv6.webp",VTV6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6tt/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vtv9hd" group-title="VTV" tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/7cb4edaea1-thumb-vtv9.webp",VTV9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="vtv10hd" group-title="VTV" tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090518/e7a60819e5-thumb-vtv10.webp",VTV10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/playlist-pre_1080p.m3u8
+#EXTINF:-1 tvg-id="28" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/07/16/185783-505482-HTV1.png" group-title="HTV",HTV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://hplus.com.vn/
+#EXTVLCOPT:http-origin=https://hplus.com.vn/
+https://rd.locket.top/tv360.m3u8?id=htv1
+#EXTINF:-1 tvg-id="29" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/06/05/904719-HTV2HD.png" group-title="HTV",HTV2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv2
+#EXTINF:-1 tvg-id="30" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/06/05/750643-HTV3.png" group-title="HTV",HTV3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv3
+#EXTINF:-1 tvg-id="31" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/08/14/359584-htv-key-web.png" group-title="HTV",HTV Key
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv4
+#EXTINF:-1 tvg-id="32" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/928755-665121-HTV7HD.png" group-title="HTV",HTV7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv7
+#EXTINF:-1 tvg-id="33" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/422430-665121-HTV9HD.png" group-title="HTV",HTV9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://rd.locket.top/tv360.m3u8?id=htv9
+#EXTINF:-1 tvg-id="34" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/546898-111250-HTVTT.png" group-title="HTV",HTV Thể Thao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htvtt
+#EXTINF:-1 tvg-id="35" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/06/05/504279-ThuanViet.png" group-title="HTV",Thuần Việt
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_tv
+#EXTINF:-1 tvg-id="36" tvg-logo="https://img.hplus.com.vn/226x127/poster/2022/08/23/948735-HTVC-PLUS-LOGO.png" group-title="HTV",HTV C
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htvc
+#EXTINF:-1 tvg-id="37" tvg-logo="https://img.hplus.com.vn/226x127/poster/2022/08/23/208163-DU-LICH-LOGO.png" group-title="HTV",HTV Du Lịch
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_dl
+#EXTINF:-1 tvg-id="39" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/591916-pHIM.png" group-title="HTV",HTV Phim
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_pt
+#EXTINF:-1 tvg-id="40" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/866192-Gia-Dinh.png" group-title="HTV",HTV Gia Đình
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_gd
+#EXTINF:-1 tvg-id="41" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/143922-pn.png" group-title="HTV",HTV Phụ Nữ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vieon.vn/
+#EXTVLCOPT:http-origin=https://vieon.vn
+https://tv.locket.top/tv360.m3u8?id=htv_pn
+#EXTINF:-1 tvg-id="204" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/19/17/1776592892204/faf411a67b05_480_270.png" group-title="HTV",HTV5
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Pixel Build/RQ1A.210105.003)
+https://rd.locket.top/tv360.m3u8?id=htv5
+#EXTINF:-1 tvg-id="161" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/17/1728296900530/38c6e7b9cb86_480_270.png" group-title="THVL",THVL1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+https://rd.locket.top/tv360.m3u8?id=thvl1
+#EXTINF:-1 tvg-id="162" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/16/1728294117402/52d6fd6199a5_480_270.png" group-title="THVL",THVL2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+https://rd.locket.top/tv360.m3u8?id=thvl2
+#EXTINF:-1 tvg-id="164" tvg-logo="https://img-evg1.tv360.vn/image1/2025/04/17/22/1744905347918/48d1f6b96d4b_480_270.png" group-title="THVL",THVL3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+https://rd.locket.top/tv360.m3u8?id=thvl3
+#EXTINF:-1 tvg-id="165" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/16/1728294229199/5f70465aa342_480_270.png" group-title="THVL",THVL4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+https://rd.locket.top/tv360.m3u8?id=thvl4
+#EXTINF:-1 tvg-id="197" tvg-logo="https://img-evg1.tv360.vn/image1/2025/09/26/10/1758857744376/434dd0684f49_480_270.png" group-title="THVL",THVL5
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Pixel Build/RQ1A.210105.003)
+https://rd.locket.top/tv360.m3u8?id=thvl5
+#EXTINF:-1 tvg-id="90" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/16/1728292026843/2a0e3c73a0a3_480_270.png" group-title="Địa phương",Bắc Ninh
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://liveh34.vtvprime.vn/hls/BACGIANGTV/index.m3u8
+#EXTINF:-1 tvg-id="168" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/16/1728292499129/aeb3499f5824_480_270.png" group-title="Địa phương",Cao Bằng
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+http://tv.locket.top/tv360.m3u8?id=caobang
+#EXTINF:-1 tvg-id="80" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/11/05/16/1762336328954/07ecc9b857a5_480_270.png" group-title="Địa phương",Cần Thơ 1
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://rd.locket.top/tv360.m3u8?id=cantho1
+#EXTINF:-1 tvg-id="191" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/11/05/16/176233636246/8ded7c5a9010_480_270.png" group-title="Địa phương",Cần Thơ 2
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Pixel Build/RQ1A.210105.003)
+https://rd.locket.top/tv360.m3u8?id=cantho2
+#EXTINF:-1 tvg-id="192" tvg-logo="https://img-evg1.tv360.vn/image1/2025/11/05/16/1762336060807/7b1128d4e7c7_480_270.png" group-title="Địa phương",Cần Thơ 3
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Pixel Build/RQ1A.210105.003)
+https://rd.locket.top/tv360.m3u8?id=cantho3
+#EXTINF:-1 tvg-id="66" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/01/09/1751337054302/df569bbaeead_480_270.png" group-title="Địa phương",Đà Nẵng 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://danangtv.vn/
+#EXTVLCOPT:http-origin=https://danangtv.vn/
+https://tv.locket.top/tv360.m3u8?id=danang1
+#EXTINF:-1 tvg-id="163" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/01/09/175133702497/eded20e0d35c_480_270.png" group-title="Địa phương",Đà Nẵng 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+https://tv.locket.top/tv360.m3u8?id=danang2
+#EXTINF:-1 tvg-id="98" tvg-logo="https://img-evg1.tv360.vn/image1/2020_09_23/1600823593760/3a9a9e608e8d_480_270.png" group-title="Địa phương",Điện Biên
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://tv.locket.top/tv360.m3u8?id=dienbien
+#EXTINF:-1 tvg-id="93" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/16/1728292646666/9cb8f84c6b6a_480_270.png" group-title="Địa phương",Đồng Nai 1
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://tv.locket.top/tv360.m3u8?id=dongnai1
+#EXTINF:-1 tvg-id="167" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/14/1728286716831/f297eef035cf_480_270.png" group-title="Địa phương",Đồng Nai 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+https://tv.locket.top/tv360.m3u8?id=dongnai2
+#EXTINF:-1 tvg-id="105" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/01/08/1751331689553/f287ef8d8574_480_270.png" group-title="Địa phương",Đồng Tháp
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://rd.locket.top/tv360.m3u8?id=dongthap1
+#EXTINF:-1 tvg-id="203" tvg-logo="https://img-evg1.tv360.vn/image1/2025/09/16/10/1757993795684/45f17a4f3b90_480_270.png" group-title="Địa phương",Đồng Tháp 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://ktv.org.vn/
+#EXTVLCOPT:http-origin=https://ktv.org.vn/
+https://rd.locket.top/tv360.m3u8?id=dongthap2
+#EXTINF:-1 tvg-id="83" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/01/15/1751357063814/d3ab51ec71c8_480_270.png" group-title="Địa phương",Gia Lai
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://rd.locket.top/tv360.m3u8?id=gialai
+#EXTINF:-1 tvg-id="73" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/16/1728293033798/d23973063be9_480_270.png" group-title="Địa phương",Hà Nội 2
+#EXTVLCOPT:http-referrer=https://hanoionline.vn/
+https://rd.locket.top/tv360.m3u8?id=hanoi2
+#EXTINF:-1 tvg-id="196" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/07/01/17/1751364753117/4f1f0d74fc87_480_270.png" group-title="Địa phương",Hà Tĩnh
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Pixel Build/RQ1A.210105.003)
+https://tv.locket.top/tv360.m3u8?id=hatinh
+#EXTINF:-1 tvg-id="170" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/16/1728293124933/96ed2cfade28_480_270.png" group-title="Địa phương",Hải Phòng
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+https://tv.locket.top/tv360.m3u8?id=haiphong
+#EXTINF:-1 tvg-id="200" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/01/08/1751332762796/cf7b86889958_480_270.png" group-title="Địa phương",Hải Phòng 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://ktv.org.vn/
+#EXTVLCOPT:http-origin=https://ktv.org.vn/
+https://rd.locket.top/tv360.m3u8?id=haiphong3
+#EXTINF:-1 tvg-id="193" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/07/01/17/1751364479653/fdd748c39c4d_480_270.png" group-title="Địa phương",Huế TV
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Pixel Build/RQ1A.210105.003)
+https://tv.locket.top/tv360.m3u8?id=hue
+#EXTINF:-1 tvg-id="70" tvg-logo="https://img-evg1.tv360.vn/image1/2023/05/16/02/1684179436941/f2452666b507_480_270.png" group-title="Địa phương",Khánh Hòa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://ktv.org.vn/
+#EXTVLCOPT:http-origin=https://ktv.org.vn/
+https://tv.locket.top/tv360.m3u8?id=khanhhoa
+#EXTINF:-1 tvg-id="199" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/01/08/1751333362278/30e1a394f567_480_270.png" group-title="Địa phương",Khánh Hòa 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://ktv.org.vn/
+#EXTVLCOPT:http-origin=https://ktv.org.vn/
+https://rd.locket.top/tv360.m3u8?id=khanhhoa1
+#EXTINF:-1 tvg-id="81" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/16/1728293379395/ade5683c1b92_480_270.png" group-title="Địa phương",Lai Châu
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://rd.locket.top/tv360.m3u8?id=laichau
+#EXTINF:-1 tvg-id="67" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/01/07/1751329203146/5c287ccfa91a_480_270.png" group-title="Địa phương",Lào Cai
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://tv.locket.top/tv360.m3u8?id=laocai
+#EXTINF:-1 tvg-id="102" tvg-logo="https://img-evg1.tv360.vn/image1/2025/09/16/10/1757993571149/e3bbf8cbc985_480_270.png" group-title="Địa phương",Lâm Đồng
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://rd.locket.top/tv360.m3u8?id=lamdong1
+#EXTINF:-1 tvg-id="201" tvg-logo="https://img-evg1.tv360.vn/image1/2025/09/16/10/1757993660312/1082b4f9d963_480_270.png" group-title="Địa phương",Lâm Đồng 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://ktv.org.vn/
+#EXTVLCOPT:http-origin=https://ktv.org.vn/
+https://rd.locket.top/tv360.m3u8?id=lamdong2
+#EXTINF:-1 tvg-id="202" tvg-logo="https://img-evg1.tv360.vn/image1/2025/09/16/10/1757993722336/e20a65c17479_480_270.png" group-title="Địa phương",Lâm Đồng 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://ktv.org.vn/
+#EXTVLCOPT:http-origin=https://ktv.org.vn/
+https://rd.locket.top/tv360.m3u8?id=lamdong3
+#EXTINF:-1 tvg-id="64" tvg-logo="https://img-evg1.tv360.vn/image1/2020_09_23/1600821989411/75bfb004e210_480_270.png" group-title="Địa phương",Nghệ An
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://tv.locket.top/tv360.m3u8?id=nghean
+#EXTINF:-1 tvg-id="65" tvg-logo="https://img-evg1.tv360.vn/image1/2024/10/07/16/1728293640310/9aea44bf0f8d_480_270.png" group-title="Địa phương",Ninh Bình
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Pixel Build/RQ1A.210105.003)
+https://rd.locket.top/tv360.m3u8?id=ninhbinh
+#EXTINF:-1 tvg-id="78" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/01/14/1751355906827/060a698d477a_480_270.png" group-title="Địa phương",Quảng Ngãi
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://rd.locket.top/tv360.m3u8?id=quangngai
+#EXTINF:-1 tvg-id="68" tvg-logo="https://s7770.cdn.mytvnet.vn/vimages/b5/51/11/10/0d/d1/b5110-pqungninh1qtv1hd-channel-unkn.png" group-title="Địa phương",Quảng Ninh 1
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://tv.locket.top/tv360.m3u8?id=quangninh1
+#EXTINF:-1 tvg-id="173" tvg-logo="https://img-evg1.tv360.vn/image1/2020_09_23/1600823599924/b1d77a6c01a0_480_270.png" group-title="Địa phương",Sơn La
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+https://tv.locket.top/tv360.m3u8?id=sonla
+#EXTINF:-1 tvg-id="62" tvg-logo="https://img-evg1.tv360.vn/image1/2026/01/10/08/1768009863485/1206cb944f9e_480_270.png" group-title="Địa phương",Tây Ninh
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://tv.locket.top/tv360.m3u8?id=tayninh
+#EXTINF:-1 tvg-id="61" tvg-logo="https://img-evg1.tv360.vn/image1/2020_09_23/1600821878406/58ff77e57117_480_270.png" group-title="Địa phương",Thanh Hóa
+#EXTVLCOPT:http-referrer=https://vtvgo.vn/
+#EXTVLCOPT:http-origin=https://vtvgo.vn
+https://rd.locket.top/tv360.m3u8?id=thanhhoa
+#EXTINF:-1 tvg-id="84" tvg-logo="https://img-evg1.tv360.vn/image1/2023/05/10/03/1683663305895/0f3f1e5bd284_480_270.png" group-title="Địa phương",Tuyên Quang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+https://tv.locket.top/tv360.m3u8?id=tuyenquang
