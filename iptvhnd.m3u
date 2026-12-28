@@ -71637,3 +71637,43 @@ https://rd.locket.top/tv360.m3u8?id=thanhhoa
 #EXTINF:-1 tvg-id="84" tvg-logo="https://img-evg1.tv360.vn/image1/2023/05/10/03/1683663305895/0f3f1e5bd284_480_270.png" group-title="Địa phương",Tuyên Quang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
 https://tv.locket.top/tv360.m3u8?id=tuyenquang
+#EXTINF:-1 tvg-id="htv1hd" tvg-logo="https://i.imgur.com/KEMSBD3.png" group-title="HTV",HTV1
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv1
+#EXTINF:-1 tvg-id="htv3hd" tvg-logo="https://i.imgur.com/TCoIsVF.png" group-title="HTV",HTV3
+https://vmttv.dpdns.org/tv360/?id=htv3
+#EXTINF:-1 tvg-id="htv4hd" tvg-logo="https://i.imgur.com/BcCA0x2.png" group-title="HTV",HTV4
+https://vmttv.dpdns.org/tv360/?id=htv4
+#EXTINF:-1 tvg-id="htv5" tvg-logo="https://i.imgur.com/EI0mJRf.png" group-title="HTV",HTV5
+https://tv.vietanhtv.top/vieon/vieon.php?id=an-vien-hd
+#EXTINF:-1 tvg-id="htv7hd" tvg-logo="https://i.imgur.com/n2PEK28.png" group-title="HTV",HTV7
+https://vmttv.dpdns.org/tv360/?id=htv7-hd
+#EXTINF:-1 tvg-id="htvcdulichhd" tvg-logo="https://i.imgur.com/mDemDFL.png" group-title="HTV",HTVC Du Lịch
+https://vmttv.dpdns.org/tv360/?id=htvc-du-lich-cuoc-song
+#EXTINF:-1 tvg-id="htvcgiadinhhd" tvg-logo="https://i.imgur.com/Al6xJme.png" group-title="HTV",HTVC Gia Đình
+https://vmttv.dpdns.org/tv360/?id=htvc-gia-dinh
+#EXTINF:-1 tvg-id="htvcphimhd" tvg-logo="https://i.imgur.com/P0wqvmu.png" group-title="HTV",HTVC Phim
+https://vmttv.dpdns.org/tv360/?id=htvc-phim-truyen-hd
+#EXTINF:-1 tvg-id="htvcphunuhd" tvg-logo="https://i.imgur.com/FxzpvHI.png" group-title="HTV",HTVC Phụ Nữ
+https://vmttv.dpdns.org/tv360/?id=htvc-phu-nu
+#EXTINF:-1 tvg-id="htvcthuanviethd" tvg-logo="https://i.imgur.com/KtMeo6q.png" group-title="HTV",HTVC Thuần Việt
+https://vmttv.dpdns.org/tv360/?id=htvc-thuan-viet
+#EXTINF:-1 tvg-id="htvcplushd" tvg-logo="https://i.imgur.com/Tkjs3C5.png" group-title="HTV",HTVC+
+https://vmttv.dpdns.org/tv360/?id=htvc
+#EXTINF:-1 tvg-id="dienbien" tvg-logo="https://i.imgur.com/hMDRDxN.png" group-title="Địa phương",Điện Biên
+http://ott4.nethubtv.vn/live/dbientv/chunklist_2.m3u8
+#EXTINF:-1 tvg-id="thanhhoa" tvg-logo="https://i.imgur.com/UwTCbZ5.png" group-title="Địa phương",Thanh Hóa
+http://cdnet-cdn-02.onsports.vn/hls/THANHHOATV/03.m3u8
+#EXTINF:-1 tvg-id="vinhlong4hd" tvg-logo="https://i.imgur.com/JWDsJxB.png" group-title="Địa phương",Vĩnh Long 4
+https://tv.vietanhtv.top/vieon/vieon.php?id=thvl4-hd
+#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
+http://media.kythuatvov.vn:7023/;stream/
+#EXTINF:-1,Universo Musical Villa Pehuenia
+https://stream.zeno.fm/khgfwxvh308uv
+#EXTINF:-1,Paul Pewitt Football
+https://stream.zeno.fm/0q7expg2bpvtv
+#EXTINF:0 type="stream" group-title="TV AO VIVO", SONY MOVIES
+https://cdn-5.nxplay.com.br/SONY_MOVIES/tracks-v2a1/mono.m3u8
+#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", CINEMAX
+http://45.185.15.154:9080/stream/24/index.m3u8
+#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", HBO XTREME
+http://45.185.15.154:9080/stream/26/index.m3u8
