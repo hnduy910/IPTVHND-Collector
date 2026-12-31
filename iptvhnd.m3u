@@ -71788,5 +71788,15 @@ https://live-ng.kinescopecdn.net/284117b9-a0e1-48a5-a4fa-6f592579c89a/master.m3u
 https://tinyurl.com/HBOAsiaSD
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="Undefined",TCM Latin America Brazil (1306p)
 https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8
-#EXTINF:-1,Universo Musical Villa Pehuenia
-https://stream.zeno.fm/khgfwxvh308uv
+#EXTINF:-1 tvg-id="Film4.uk@SD" tvg-logo="https://i.imgur.com/MTSgoGI.png" http-referrer="https://olsp.live.dash.c4assets.com" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Movies",Film4 (United Kingdom) (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
+#EXTINF:-1 tvg-id="HBO2.ro@HD" tvg-logo="https://i.imgur.com/53mBgZI.png" group-title="Movies;Series",HBO 2 (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135
+#EXTINF:-1 tvg-id="HBO3.ro@HD" tvg-logo="https://i.imgur.com/3QIHh2V.png" group-title="Movies",HBO 3 (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137
+#EXTINF:-1 tvg-id="HBO.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Movies;Series",HBO (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
+#EXTINF:-1 tvg-logo="https://i.imgur.com/L8LTymM.jpg" group-title="ENGLISH MOVIES",HBO
+http://otv.ftpbd.net/streams/111/index.m3u8
