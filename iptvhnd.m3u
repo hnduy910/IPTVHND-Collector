@@ -71806,10 +71806,6 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
 #EXTINF:-1 tvg-logo="https://i.imgur.com/L8LTymM.jpg" group-title="ENGLISH MOVIES",HBO
 http://otv.ftpbd.net/streams/111/index.m3u8
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/
-#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
-http://media.kythuatvov.vn:7023/stream/
 #EXTINF:-1 tvg-chno="174" tvg-id="Football.Dummy.us" tvg-name="[American Football] Miami Hurricanes at Utah Utes 1 (SPRTSBITE)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[American Football] Miami Hurricanes at Utah Utes 1 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -71938,3 +71934,5 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h0217/02.m3u8
 #EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/HwXQJXW.png?v=1.0.0.1" group-title="NASIONAL" ,SCTV B
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-group1-densxvisionhd-1.dens.tv/h/h0217/index.m3u8
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="VIỆT NAM",LAM DONG (FM97MHz)
+http://sohoa.truyenthanhthongminh.vn:80/lamdong
