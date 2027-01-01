@@ -693,6 +693,8 @@
 # Total Channels: 75
 # Generated: 2026-12-31T02:34:55Z
 # -------- AYUDANOS --------
+# Vietnam working channels (60) - updated 2027-01-01 16:37 UTC (2027-01-01 11:37 AM EST) - 6:23 AM recheck (catch-up +5h 13m)
+# 更新时间: 2027-01-02 03:34:49　频道数: 906　线路数: 998
 #EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="General",An Giang TV1 (1080p) [Geo-blocked]
 https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
 #EXTINF:-1 tvg-id="AnGiangTV2.vn@SD" tvg-logo="https://i.imgur.com/efrauLr.png" group-title="Entertainment",An Giang TV2 (1080p) [Geo-blocked]
@@ -71936,3 +71938,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h0217/02.m3u8
 https://op-group1-densxvisionhd-1.dens.tv/h/h0217/index.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="VIỆT NAM",LAM DONG (FM97MHz)
 http://sohoa.truyenthanhthongminh.vn:80/lamdong
+#EXTINF:-1,VOV Giao Thông Hà Nội
+http://media.kythuatvov.vn:7025/stream/
+#EXTINF:-1 tvg-name="Nghệ An TV" group-title="境外其他",Nghệ An TV
+http://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
+#EXTINF:-1 tvg-name="Quảng Ngãi TV1" group-title="境外其他",Quảng Ngãi TV1
+http://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
