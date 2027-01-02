@@ -71938,9 +71938,11 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h0217/02.m3u8
 https://op-group1-densxvisionhd-1.dens.tv/h/h0217/index.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="VIỆT NAM",LAM DONG (FM97MHz)
 http://sohoa.truyenthanhthongminh.vn:80/lamdong
-#EXTINF:-1,VOV Giao Thông Hà Nội
-http://media.kythuatvov.vn:7025/stream/
 #EXTINF:-1 tvg-name="Nghệ An TV" group-title="境外其他",Nghệ An TV
 http://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
 #EXTINF:-1 tvg-name="Quảng Ngãi TV1" group-title="境外其他",Quảng Ngãi TV1
 http://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
+#EXTINF:-1 tvg-id="Film4.uk@HD" tvg-logo="https://i.imgur.com/MTSgoGI.png" group-title="Movies",Film4 (United Kingdom) HD (720p)
+http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsFootball.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png" group-title="Sports",Sky Sports Football
+http://15.204.22.117/stream/837/index.m3u8
